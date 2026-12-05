@@ -9514,7 +9514,7 @@
 		<Year>2012</Year>
 		<Month>6</Month>
 		<Day>18</Day>
-		<OpenAccess>Bronze Open Access</OpenAccess>
+		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1038/msb.2013.7</id>
@@ -9687,6 +9687,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1093/synbio/ysag014</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>CyanoSource: a biofoundry-based plasmid vector and gene knockout collection for the model cyanobacterium Synechocystis sp. PCC 6803</Title>
+		<DOI>10.1093/synbio/ysag014</DOI>
+		<JournalName>Synthetic Biology</JournalName>
+		<JournalVolume>11</JournalVolume>
+		<JournalPages />
+		<ContributorIds>halla, grandell</ContributorIds>
+		<ContributorList>Nenninger A, Mejías R, Donovan S, Vegh P, Gilmour C, Fragkoudis R, Puzorjov A, Ball J, Ives L, Hall A, Grandellis C, Carrasco López JA, Lea-Smith DJ, McCormick AJ</ContributorList>
+		<Year>2026</Year>
+		<Month />
+		<Day />
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1007/s10681-026-03731-8</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -9702,23 +9719,6 @@
 		<Month>5</Month>
 		<Day>28</Day>
 		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1093/synbio/ysag014</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>CyanoSource: A Biofoundry-based plasmid vector and gene knockout collection for the model cyanobacterium Synechocystis sp. PCC 6803</Title>
-		<DOI>10.1093/synbio/ysag014</DOI>
-		<JournalName>Synthetic Biology</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>halla, grandell</ContributorIds>
-		<ContributorList>Nenninger A, Mejías R, Donovan S, Vegh P, Gilmour C, Fragkoudis R, Puzorjov A, Ball J, Ives L, Hall A, Grandellis C, Carrasco López JA, Lea-Smith DJ, McCormick AJ</ContributorList>
-		<Year>2026</Year>
-		<Month>11</Month>
-		<Day>17</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1007/978-94-010-0265-3_7</id>
@@ -18460,6 +18460,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.21203/rs.3.rs-4802733/v1</id>
+		<Organisation>EI</Organisation>
+		<Category>PrePrint</Category>
+		<CategoryID>124</CategoryID>
+		<Title>Windthrow disturbance impacts soil biogeochemistry and bacterial communities in a temperate forest</Title>
+		<DOI>10.21203/rs.3.rs-4802733/v1</DOI>
+		<JournalName>Research Square</JournalName>
+		<JournalVolume />
+		<JournalPages />
+		<ContributorIds />
+		<ContributorList>Waring B, Lancastle L, Bell T, Bidartondo MI, García-Díaz P, Lambin X, Vanguelova E, Windram FA</ContributorList>
+		<Year>2024</Year>
+		<Month>8</Month>
+		<Day>26</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1016/j.nmni.2024.101486</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -22461,6 +22478,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1101/2023.01.16.523562</id>
+		<Organisation>EI</Organisation>
+		<Category>PrePrint</Category>
+		<CategoryID>124</CategoryID>
+		<Title>Caution Regarding the Specificities of Pan-Cancer Microbial Structure</Title>
+		<DOI>10.1101/2023.01.16.523562</DOI>
+		<JournalName>bioRxiv</JournalName>
+		<JournalVolume />
+		<JournalPages />
+		<ContributorIds>brewerd</ContributorIds>
+		<ContributorList>Gihawi A, Cooper CS, Brewer DS</ContributorList>
+		<Year>2023</Year>
+		<Month>1</Month>
+		<Day>18</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.3389/fmicb.2022.960747</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -25000,6 +25034,40 @@
 		<Year>2021</Year>
 		<Month>3</Month>
 		<Day>11</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1093/gigascience/giaa074</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Corrigendum to: Metagenomic analysis of planktonic riverine microbial consortia using nanopore sequencing reveals insight into river microbe taxonomy and function</Title>
+		<DOI>10.1093/gigascience/giaa074</DOI>
+		<JournalName>GigaScience</JournalName>
+		<JournalVolume>9</JournalVolume>
+		<JournalPages />
+		<ContributorIds>leggettr, peeln</ContributorIds>
+		<ContributorList>Reddington K, Eccles D, O'Grady J, Drown DM, Hansen LH, Nielsen TK, Ducluzeau A, Leggett RM, Heavens D, Peel N, Snutch TP, Bayega A, Oikonomopoulos S, Ragoussis J, Barry T, van der Helm E, Jolic D, Richardson H, Jansen H, Tyson JR, Jain M, Brown BL</ContributorList>
+		<Year>2020</Year>
+		<Month>6</Month>
+		<Day>1</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1016/j.postharvbio.2020.111420</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>New insights into the effects of ethylene on ABA catabolism, sweetening and dormancy in stored potato tubers</Title>
+		<DOI>10.1016/j.postharvbio.2020.111420</DOI>
+		<JournalName>Postharvest Biology and Technology</JournalName>
+		<JournalVolume>173</JournalVolume>
+		<JournalPages>111420</JournalPages>
+		<ContributorIds />
+		<ContributorList>Tosetti R, Waters A, Chope G, Cools K, Alamar M, McWilliam S, Thompson A, Terry L</ContributorList>
+		<Year>2021</Year>
+		<Month>3</Month>
+		<Day />
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
