@@ -1755,41 +1755,7 @@
 		<Year>2014</Year>
 		<Month>9</Month>
 		<Day>14</Day>
-		<OpenAccess>No Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/ismej.2014.175</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Stable-isotope probing and metagenomics reveal predation by protozoa drives E. coli removal in slow sand filters</Title>
-		<DOI>10.1038/ismej.2014.175</DOI>
-		<JournalName>The ISME Journal</JournalName>
-		<JournalVolume>9</JournalVolume>
-		<JournalPages>797-808</JournalPages>
-		<ContributorIds>quince</ContributorIds>
-		<ContributorList>Haig S, Schirmer M, D’Amore R, Gibbs J, Davies RL, Collins G, Quince C</ContributorList>
-		<Year>2014</Year>
-		<Month>10</Month>
-		<Day>3</Day>
 		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/ismej.2015.101</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Phylogenetic congruence and ecological coherence in terrestrial Thaumarchaeota</Title>
-		<DOI>10.1038/ismej.2015.101</DOI>
-		<JournalName>The ISME Journal</JournalName>
-		<JournalVolume>10</JournalVolume>
-		<JournalPages>85-96</JournalPages>
-		<ContributorIds>quince</ContributorIds>
-		<ContributorList>Oton EV, Quince C, Nicol GW, Prosser JI, Gubry-Rangin C</ContributorList>
-		<Year>2015</Year>
-		<Month>7</Month>
-		<Day>3</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1371/journal.pone.0135627</id>
@@ -1806,40 +1772,6 @@
 		<Year>2015</Year>
 		<Month>8</Month>
 		<Day>14</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1128/mBio.00729-15</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>The Relationship between Microbial Community Evenness and Function in Slow Sand Filters</Title>
-		<DOI>10.1128/mBio.00729-15</DOI>
-		<JournalName>mBio</JournalName>
-		<JournalVolume>6</JournalVolume>
-		<JournalPages />
-		<ContributorIds>quince</ContributorIds>
-		<ContributorList>Haig S, Quince C, Davies RL, Dorea CC, Collins G</ContributorList>
-		<Year>2015</Year>
-		<Month>10</Month>
-		<Day>30</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.7717/peerj.1319</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Anvi’o: an advanced analysis and visualization platform for ‘omics data</Title>
-		<DOI>10.7717/peerj.1319</DOI>
-		<JournalName>PeerJ</JournalName>
-		<JournalVolume>3</JournalVolume>
-		<JournalPages>e1319</JournalPages>
-		<ContributorIds>quince</ContributorIds>
-		<ContributorList>Eren AM, Esen ÖC, Quince C, Vineis JH, Morrison HG, Sogin ML, Delmont TO</ContributorList>
-		<Year>2015</Year>
-		<Month>10</Month>
-		<Day>8</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -4905,7 +4837,7 @@
 		<Year>2019</Year>
 		<Month>9</Month>
 		<Day>23</Day>
-		<OpenAccess>No Open Access</OpenAccess>
+		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.3389/fmicb.2018.03356</id>
@@ -6248,23 +6180,6 @@
 		<Year>2005</Year>
 		<Month>12</Month>
 		<Day>1</Day>
-		<OpenAccess>Bronze Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1182/blood-2006-07-036269</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Comparative gene expression profiling of in vitro differentiated megakaryocytes and erythroblasts identifies novel activatory and inhibitory platelet membrane proteins</Title>
-		<DOI>10.1182/blood-2006-07-036269</DOI>
-		<JournalName>Blood</JournalName>
-		<JournalVolume>109</JournalVolume>
-		<JournalPages>3260-3269</JournalPages>
-		<ContributorIds>macaulai</ContributorIds>
-		<ContributorList>Macaulay IC, Tijssen MR, Thijssen-Timmer DC, Gusnanto A, Steward M, Burns P, Langford CF, Ellis PD, Dudbridge F, Zwaginga J, Watkins NA, van der Schoot CE, Ouwehand WH</ContributorList>
-		<Year>2006</Year>
-		<Month>12</Month>
-		<Day>27</Day>
 		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -9344,7 +9259,7 @@
 		<Year>2008</Year>
 		<Month>7</Month>
 		<Day />
-		<OpenAccess>No Open Access</OpenAccess>
+		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/j.cbpa.2008.04.393</id>
@@ -10799,6 +10714,23 @@
 		<Month>4</Month>
 		<Day>18</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1007/s00438-005-1135-8</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Characterization of Na, K-ATPase genes in Atlantic salmon (Salmo salar) and comparative genomic organization with rainbow trout (Oncorhynchus mykiss)</Title>
+		<DOI>10.1007/s00438-005-1135-8</DOI>
+		<JournalName>Molecular Genetics and Genomics</JournalName>
+		<JournalVolume>273</JournalVolume>
+		<JournalPages>474-483</JournalPages>
+		<ContributorIds>gharbik</ContributorIds>
+		<ContributorList>Gharbi K, Ferguson MM, Danzmann RG</ContributorList>
+		<Year>2005</Year>
+		<Month>5</Month>
+		<Day>10</Day>
+		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1111/j.1365-2052.2005.01305.x</id>
@@ -20024,6 +19956,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1111/1755-0998.13967</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Genomics‐informed captive breeding can reduce inbreeding depression and the genetic load in zoo populations</Title>
+		<DOI>10.1111/1755-0998.13967</DOI>
+		<JournalName>Molecular Ecology Resources</JournalName>
+		<JournalVolume>24</JournalVolume>
+		<JournalPages />
+		<ContributorIds>dap24saf</ContributorIds>
+		<ContributorList>Speak SA, Birley T, Bortoluzzi C, Clark MD, Percival‐Alwyn L, Morales HE, van Oosterhout C</ContributorList>
+		<Year>2024</Year>
+		<Month>5</Month>
+		<Day>10</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1073/pnas.2314213121</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -21151,6 +21100,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.21203/rs.2.14301/v2</id>
+		<Organisation>EI</Organisation>
+		<Category>PrePrint</Category>
+		<CategoryID>124</CategoryID>
+		<Title>Analysis of structural variants in four African Cichlids highlights an association with developmental and immune related genes</Title>
+		<DOI>10.21203/rs.2.14301/v2</DOI>
+		<JournalName>Research Square</JournalName>
+		<JournalVolume />
+		<JournalPages />
+		<ContributorIds>mana, mehtat, haertyw</ContributorIds>
+		<ContributorList>Dolfin LP, Man A, Mehta T, Haerty W, Palma FD</ContributorList>
+		<Year>2020</Year>
+		<Month>2</Month>
+		<Day>10</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.21203/rs.3.rs-15753/v2</id>
 		<Organisation>EI</Organisation>
 		<Category>PrePrint</Category>
@@ -21573,7 +21539,7 @@
 		<Year>2018</Year>
 		<Month>11</Month>
 		<Day>8</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1101/2023.09.11.557152</id>
@@ -21658,6 +21624,23 @@
 		<Year>2023</Year>
 		<Month>7</Month>
 		<Day>24</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1038/s42003-023-04965-1</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Stress-responsive Gdf15 counteracts renointestinal toxicity via autophagic and microbiota reprogramming</Title>
+		<DOI>10.1038/s42003-023-04965-1</DOI>
+		<JournalName>Communications Biology</JournalName>
+		<JournalVolume>6</JournalVolume>
+		<JournalPages />
+		<ContributorIds />
+		<ContributorList>Ray N, Park SJ, Jung H, Kim J, Korcsmaros T, Moon Y</ContributorList>
+		<Year>2023</Year>
+		<Month>6</Month>
+		<Day>3</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -23599,7 +23582,7 @@
 		<Year>2020</Year>
 		<Month />
 		<Day />
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.12688/f1000research.54159.1</id>
@@ -26037,7 +26020,7 @@
 		<Year>2020</Year>
 		<Month>4</Month>
 		<Day>6</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1101/2020.11.14.20231878</id>
@@ -26464,7 +26447,7 @@
 		<Year>2020</Year>
 		<Month>2</Month>
 		<Day />
-		<OpenAccess>No Open Access</OpenAccess>
+		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1101/2020.02.27.967901</id>
@@ -27810,7 +27793,7 @@
 		<Year>2018</Year>
 		<Month>1</Month>
 		<Day>17</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/nar/gky142</id>
@@ -32519,6 +32502,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1038/nature12111</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>The zebrafish reference genome sequence and its relationship to the human genome</Title>
+		<DOI>10.1038/nature12111</DOI>
+		<JournalName>Nature</JournalName>
+		<JournalVolume>496</JournalVolume>
+		<JournalPages>498-503</JournalPages>
+		<ContributorIds>birdc, caccamom, mclark, mclayk, rogersj, saunderd</ContributorIds>
+		<ContributorList>Howe K, Clark MD, Torroja CF, Torrance J, Berthelot C, Muffato M, Collins JE, Humphray S, McLaren K, Matthews L, McLaren S, Sealy I, Caccamo M, Churcher C, Scott C, Barrett JC, Koch R, Rauch G, White S, Chow W, Kilian B, Quintais LT, Guerra-Assunção JA, Zhou Y, Gu Y, Yen J, Vogel J, Eyre T, Redmond S, Banerjee R, Chi J, Fu B, Langley E, Maguire SF, Laird GK, Lloyd D, Kenyon E, Donaldson S, Sehra H, Almeida-King J, Loveland J, Trevanion S, Jones M, Quail M, Willey D, Hunt A, Burton J, Sims S, McLay K, Plumb B, Davis J, Clee C, Oliver K, Clark R, Riddle C, Elliott D, Threadgold G, Harden G, Ware D, Begum S, Mortimore B, Kerry G, Heath P, Phillimore B, Tracey A, Corby N, Dunn M, Johnson C, Wood J, Clark S, Pelan S, Griffiths G, Smith M, Glithero R, Howden P, Barker N, Lloyd C, Stevens C, Harley J, Holt K, Panagiotidis G, Lovell J, Beasley H, Henderson C, Gordon D, Auger K, Wright D, Collins J, Raisen C, Dyer L, Leung K, Robertson L, Ambridge K, Leongamornlert D, McGuire S, Gilderthorp R, Griffiths C, Manthravadi D, Nichol S, Barker G, Whitehead S, Kay M, Brown J, Murnane C, Gray E, Humphries M, Sycamore N, Barker D, Saunders D, Wallis J, Babbage A, Hammond S, Mashreghi-Mohammadi M, Barr L, Martin S, Wray P, Ellington A, Matthews N, Ellwood M, Woodmansey R, Clark G, Cooper JD, Tromans A, Grafham D, Skuce C, Pandian R, Andrews R, Harrison E, Kimberley A, Garnett J, Fosker N, Hall R, Garner P, Kelly D, Bird C, Palmer S, Gehring I, Berger A, Dooley CM, Ersan-Ürün Z, Eser C, Geiger H, Geisler M, Karotki L, Kirn A, Konantz J, Konantz M, Oberländer M, Rudolph-Geiger S, Teucke M, Lanz C, Raddatz G, Osoegawa K, Zhu B, Rapp A, Widaa S, Langford C, Yang F, Schuster SC, Carter NP, Harrow J, Ning Z, Herrero J, Searle SMJ, Enright A, Geisler R, Plasterk RHA, Lee C, Westerfield M, de Jong PJ, Zon LI, Postlethwait JH, Nüsslein-Volhard C, Hubbard TJP, Crollius HR, Rogers J, Stemple DL</ContributorList>
+		<Year>2013</Year>
+		<Month>4</Month>
+		<Day>17</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1093/bib/bbt022</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -35988,7 +35988,7 @@
 		<Year>2016</Year>
 		<Month>6</Month>
 		<Day />
-		<OpenAccess>No Open Access</OpenAccess>
+		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1371/journal.pone.0157046</id>
@@ -37212,7 +37212,7 @@
 		<Year>2017</Year>
 		<Month>7</Month>
 		<Day>17</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1007/s11032-017-0700-2</id>
@@ -38849,6 +38849,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1186/s12870-018-1564-2</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Comprehensive assembly and analysis of the transcriptome of maritime pine developing embryos</Title>
+		<DOI>10.1186/s12870-018-1564-2</DOI>
+		<JournalName>BMC Plant Biology</JournalName>
+		<JournalVolume>18</JournalVolume>
+		<JournalPages />
+		<ContributorIds>devegaj</ContributorIds>
+		<ContributorList>Rodrigues AS, De Vega JJ, Miguel CM</ContributorList>
+		<Year>2018</Year>
+		<Month>12</Month>
+		<Day />
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1093/gigascience/giy131</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -40293,7 +40310,7 @@
 		<Year>2020</Year>
 		<Month>3</Month>
 		<Day>8</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/molbev/msaa052</id>
@@ -40973,7 +40990,7 @@
 		<Year>2020</Year>
 		<Month>8</Month>
 		<Day>20</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1101/2020.08.25.266213</id>
@@ -41024,7 +41041,7 @@
 		<Year>2020</Year>
 		<Month>8</Month>
 		<Day>17</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/ecco-jcc/jjaa257</id>
@@ -43563,7 +43580,7 @@
 		<Year>2022</Year>
 		<Month>5</Month>
 		<Day>16</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1101/2022.05.10.490902</id>
