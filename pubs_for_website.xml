@@ -1758,6 +1758,40 @@
 		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1038/ismej.2014.175</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Stable-isotope probing and metagenomics reveal predation by protozoa drives E. coli removal in slow sand filters</Title>
+		<DOI>10.1038/ismej.2014.175</DOI>
+		<JournalName>The ISME Journal</JournalName>
+		<JournalVolume>9</JournalVolume>
+		<JournalPages>797-808</JournalPages>
+		<ContributorIds>quince</ContributorIds>
+		<ContributorList>Haig S, Schirmer M, D’Amore R, Gibbs J, Davies RL, Collins G, Quince C</ContributorList>
+		<Year>2014</Year>
+		<Month>10</Month>
+		<Day>3</Day>
+		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1038/ismej.2015.101</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Phylogenetic congruence and ecological coherence in terrestrial Thaumarchaeota</Title>
+		<DOI>10.1038/ismej.2015.101</DOI>
+		<JournalName>The ISME Journal</JournalName>
+		<JournalVolume>10</JournalVolume>
+		<JournalPages>85-96</JournalPages>
+		<ContributorIds>quince</ContributorIds>
+		<ContributorList>Oton EV, Quince C, Nicol GW, Prosser JI, Gubry-Rangin C</ContributorList>
+		<Year>2015</Year>
+		<Month>7</Month>
+		<Day>3</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1371/journal.pone.0135627</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -1772,6 +1806,40 @@
 		<Year>2015</Year>
 		<Month>8</Month>
 		<Day>14</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1128/mBio.00729-15</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>The Relationship between Microbial Community Evenness and Function in Slow Sand Filters</Title>
+		<DOI>10.1128/mBio.00729-15</DOI>
+		<JournalName>mBio</JournalName>
+		<JournalVolume>6</JournalVolume>
+		<JournalPages />
+		<ContributorIds>quince</ContributorIds>
+		<ContributorList>Haig S, Quince C, Davies RL, Dorea CC, Collins G</ContributorList>
+		<Year>2015</Year>
+		<Month>10</Month>
+		<Day>30</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.7717/peerj.1319</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Anvi’o: an advanced analysis and visualization platform for ‘omics data</Title>
+		<DOI>10.7717/peerj.1319</DOI>
+		<JournalName>PeerJ</JournalName>
+		<JournalVolume>3</JournalVolume>
+		<JournalPages>e1319</JournalPages>
+		<ContributorIds>quince</ContributorIds>
+		<ContributorList>Eren AM, Esen ÖC, Quince C, Vineis JH, Morrison HG, Sogin ML, Delmont TO</ContributorList>
+		<Year>2015</Year>
+		<Month>10</Month>
+		<Day>8</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -6183,6 +6251,23 @@
 		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1182/blood-2006-07-036269</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Comparative gene expression profiling of in vitro differentiated megakaryocytes and erythroblasts identifies novel activatory and inhibitory platelet membrane proteins</Title>
+		<DOI>10.1182/blood-2006-07-036269</DOI>
+		<JournalName>Blood</JournalName>
+		<JournalVolume>109</JournalVolume>
+		<JournalPages>3260-3269</JournalPages>
+		<ContributorIds>macaulai</ContributorIds>
+		<ContributorList>Macaulay IC, Tijssen MR, Thijssen-Timmer DC, Gusnanto A, Steward M, Burns P, Langford CF, Ellis PD, Dudbridge F, Zwaginga J, Watkins NA, van der Schoot CE, Ouwehand WH</ContributorList>
+		<Year>2006</Year>
+		<Month>12</Month>
+		<Day>27</Day>
+		<OpenAccess>Bronze Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1182/blood-2006-09-047449</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -7743,7 +7828,7 @@
 		<Year>2026</Year>
 		<Month>5</Month>
 		<Day>5</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.64898/2026.08.31.747859</id>
@@ -7761,6 +7846,23 @@
 		<Month>9</Month>
 		<Day>3</Day>
 		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1099/mgen.0.001922</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Machine learning approaches for the identification and analysis of enterotoxin genes in Staphylococcus aureus genomes</Title>
+		<DOI>10.1099/mgen.0.001922</DOI>
+		<JournalName>Microbial Genomics</JournalName>
+		<JournalVolume>12</JournalVolume>
+		<JournalPages />
+		<ContributorIds>leggettr, tas26cip</ContributorIds>
+		<ContributorList>Uttin A, Leggett RM, Moulton V, Dicks J</ContributorList>
+		<Year>2026</Year>
+		<Month>12</Month>
+		<Day>11</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.21203/rs.3.rs-9938930/v1</id>
@@ -8952,7 +9054,7 @@
 		<Year>2000</Year>
 		<Month>12</Month>
 		<Day />
-		<OpenAccess>No Open Access</OpenAccess>
+		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/S0960-9822(00)00630-8</id>
@@ -9612,7 +9714,7 @@
 		<JournalVolume />
 		<JournalPages />
 		<ContributorIds>wrightj, halla</ContributorIds>
-		<ContributorList>Powell OR, Gilbert D, Steed A, O'Hara T, Vickers M, Paajanen P, Wright J, Badgami R, Hall A, Steuernagel B, Nicholson P, Wulff BBH</ContributorList>
+		<ContributorList>Powell OR, Gilbert D, Steed A, O’Hara T, Vickers M, Paajanen P, Wright J, Badgami R, Hall A, Steuernagel B, Nicholson P, Wulff BBH</ContributorList>
 		<Year>2025</Year>
 		<Month>7</Month>
 		<Day>14</Day>
@@ -9669,7 +9771,7 @@
 		<Year>2002</Year>
 		<Month>11</Month>
 		<Day />
-		<OpenAccess>No Open Access</OpenAccess>
+		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1038/sj.hdy.6800305</id>
@@ -12482,6 +12584,23 @@
 		<Year>2021</Year>
 		<Month>11</Month>
 		<Day>27</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1021/acssynbio.6c00635</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Barcoded-Plasmid DNA Library Construction for Recording Cell Lineage Tracing Enabled by a Scalable and Modular Biofoundry-Based Automated Robotic Pipeline</Title>
+		<DOI>10.1021/acssynbio.6c00635</DOI>
+		<JournalName>ACS Synthetic Biology</JournalName>
+		<JournalVolume />
+		<JournalPages />
+		<ContributorIds>taf22big, yor25yat, jod23rof, lany, haertyw, wojtowic, grandell</ContributorIds>
+		<ContributorList>Tassinari E, Ives L, Hawkins E, Annese D, Fonseca S, Lan Y, Haerty W, Wojtowicz EE, Grandellis C</ContributorList>
+		<Year>2026</Year>
+		<Month>12</Month>
+		<Day>11</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -21233,7 +21352,7 @@
 		<Year>2024</Year>
 		<Month>1</Month>
 		<Day>9</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/aob/mcad192</id>
@@ -24200,7 +24319,7 @@
 		<Year>2021</Year>
 		<Month>8</Month>
 		<Day>5</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1101/2021.03.20.436262</id>
@@ -24251,7 +24370,7 @@
 		<Year>2021</Year>
 		<Month>12</Month>
 		<Day>17</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1101/2021.06.09.447709</id>
@@ -28201,7 +28320,7 @@
 		<Year>2017</Year>
 		<Month>8</Month>
 		<Day>30</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1038/s41421-018-0032-3</id>
