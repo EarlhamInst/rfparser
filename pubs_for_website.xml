@@ -206,6 +206,295 @@
 		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1016/j.neunet.2019.08.011</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Synchronization of memristive neural networks with leakage delay and parameters mismatch via event-triggered control</Title>
+		<DOI>10.1016/j.neunet.2019.08.011</DOI>
+		<JournalName>Neural Networks</JournalName>
+		<JournalVolume>119</JournalVolume>
+		<JournalPages>178-189</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Cao Y, Wang S, Guo Z, Huang T, Wen S</ContributorList>
+		<Year>2019</Year>
+		<Month>11</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1016/j.amc.2019.05.040</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Passivity and passification of memristive neural networks with leakage term and time-varying delays</Title>
+		<DOI>10.1016/j.amc.2019.05.040</DOI>
+		<JournalName>Applied Mathematics and Computation</JournalName>
+		<JournalVolume>361</JournalVolume>
+		<JournalPages>294-310</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Wang S, Cao Y, Huang T, Wen S</ContributorList>
+		<Year>2019</Year>
+		<Month>11</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1016/j.neucom.2019.11.003</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Quantized synchronization of memristive neural networks with time-varying delays via super-twisting algorithm</Title>
+		<DOI>10.1016/j.neucom.2019.11.003</DOI>
+		<JournalName>Neurocomputing</JournalName>
+		<JournalVolume>380</JournalVolume>
+		<JournalPages>133-140</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Sun B, Wen S, Wang S, Huang T, Chen Y, Li P</ContributorList>
+		<Year>2020</Year>
+		<Month>3</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1016/j.ins.2020.01.022</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Event-triggered distributed control for synchronization of multiple memristive neural networks under cyber-physical attacks</Title>
+		<DOI>10.1016/j.ins.2020.01.022</DOI>
+		<JournalName>Information Sciences</JournalName>
+		<JournalVolume>518</JournalVolume>
+		<JournalPages>361-375</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Wang S, Cao Y, Huang T, Chen Y, Wen S</ContributorList>
+		<Year>2020</Year>
+		<Month>5</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1016/j.neunet.2020.03.014</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Exponential synchronization of memristive neural networks with time-varying delays via quantized sliding-mode control</Title>
+		<DOI>10.1016/j.neunet.2020.03.014</DOI>
+		<JournalName>Neural Networks</JournalName>
+		<JournalVolume>126</JournalVolume>
+		<JournalPages>163-169</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Sun B, Wang S, Cao Y, Guo Z, Huang T, Wen S</ContributorList>
+		<Year>2020</Year>
+		<Month>6</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1109/tnnls.2021.3107550</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Approximate Optimal Control for Nonlinear Systems With Periodic Event-Triggered Mechanism</Title>
+		<DOI>10.1109/tnnls.2021.3107550</DOI>
+		<JournalName>IEEE Transactions on Neural Networks and Learning Systems</JournalName>
+		<JournalVolume>34</JournalVolume>
+		<JournalPages>2722-2731</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Wang S, Wen S, Shi K, Zhou X, Huang T</ContributorList>
+		<Year>2023</Year>
+		<Month>6</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1109/tcyb.2020.2983481</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Periodic Event-Triggered Synchronization of Multiple Memristive Neural Networks With Switching Topologies and Parameter Mismatch</Title>
+		<DOI>10.1109/tcyb.2020.2983481</DOI>
+		<JournalName>IEEE Transactions on Cybernetics</JournalName>
+		<JournalVolume>51</JournalVolume>
+		<JournalPages>427-437</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Wang S, Cao Y, Guo Z, Yan Z, Wen S, Huang T</ContributorList>
+		<Year>2021</Year>
+		<Month>1</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1109/tnnls.2022.3169417</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Suboptimal Leader-to-Coordination Control for Nonlinear Systems With Switching Topologies: A Learning-Based Method</Title>
+		<DOI>10.1109/tnnls.2022.3169417</DOI>
+		<JournalName>IEEE Transactions on Neural Networks and Learning Systems</JournalName>
+		<JournalVolume>34</JournalVolume>
+		<JournalPages>10578-10588</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Wang S, Wen S, Yang Y, Shi K, Huang T</ContributorList>
+		<Year>2023</Year>
+		<Month>12</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1109/tsmc.2022.3203176</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Robust Adaptive Safety-Critical Control for Unknown Systems With Finite-Time Elementwise Parameter Estimation</Title>
+		<DOI>10.1109/tsmc.2022.3203176</DOI>
+		<JournalName>IEEE Transactions on Systems, Man, and Cybernetics: Systems</JournalName>
+		<JournalVolume>53</JournalVolume>
+		<JournalPages>1607-1617</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Wang S, Lyu B, Wen S, Shi K, Zhu S, Huang T</ContributorList>
+		<Year>2023</Year>
+		<Month>3</Month>
+		<Day />
+		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1109/TSMC.2023.3240290</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Suboptimal Safety-Critical Control for Continuous Systems Using Prediction–Correction Online Optimization</Title>
+		<DOI>10.1109/TSMC.2023.3240290</DOI>
+		<JournalName>IEEE Transactions on Systems, Man, and Cybernetics: Systems</JournalName>
+		<JournalVolume>53</JournalVolume>
+		<JournalPages>4091-4101</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Wang S, Wen S, Yang Y, Cao Y, Shi K, Huang T</ContributorList>
+		<Year>2023</Year>
+		<Month>7</Month>
+		<Day />
+		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1109/TNNLS.2023.3265383</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>AutoGMap: Learning to Map Large-Scale Sparse Graphs on Memristive Crossbars</Title>
+		<DOI>10.1109/TNNLS.2023.3265383</DOI>
+		<JournalName>IEEE Transactions on Neural Networks and Learning Systems</JournalName>
+		<JournalVolume>35</JournalVolume>
+		<JournalPages>12888-12898</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Lyu B, Wang S, Wen S, Shi K, Yang Y, Zeng L, Huang T</ContributorList>
+		<Year>2024</Year>
+		<Month>9</Month>
+		<Day />
+		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1016/j.jfranklin.2023.12.022</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Robust model predictive control for continuous nonlinear systems with the quasi-infinite adaptive horizon algorithm</Title>
+		<DOI>10.1016/j.jfranklin.2023.12.022</DOI>
+		<JournalName>Journal of the Franklin Institute</JournalName>
+		<JournalVolume>361</JournalVolume>
+		<JournalPages>748-763</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Zhang C, Wang S, Cao Y, Zhu S, Guo Z, Wen S</ContributorList>
+		<Year>2024</Year>
+		<Month>1</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1609/aaai.v38i14.29488</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Constrained Bayesian Optimization under Partial Observations: Balanced Improvements and Provable Convergence</Title>
+		<DOI>10.1609/aaai.v38i14.29488</DOI>
+		<JournalName>Proceedings of the AAAI Conference on Artificial Intelligence</JournalName>
+		<JournalVolume>38</JournalVolume>
+		<JournalPages>15607-15615</JournalPages>
+		<ContributorIds>zod26nas, cal26jon</ContributorIds>
+		<ContributorList>Wang S, Li K</ContributorList>
+		<Year>2024</Year>
+		<Month>3</Month>
+		<Day>24</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1109/TASE.2024.3466791</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Safe Control Framework of Multi-Agent Systems From a Performance Enhancement Perspective</Title>
+		<DOI>10.1109/TASE.2024.3466791</DOI>
+		<JournalName>IEEE Transactions on Automation Science and Engineering</JournalName>
+		<JournalVolume>22</JournalVolume>
+		<JournalPages>7622-7631</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Li B, Wang S, Guo Z, Zhu S, Huang J, Sun J, Wen G, Wen S</ContributorList>
+		<Year>2025</Year>
+		<Month />
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1109/TCST.2025.3561059</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Optimal Parameter Adaptation for Safety-Critical Control via Safe Barrier Bayesian Optimization</Title>
+		<DOI>10.1109/TCST.2025.3561059</DOI>
+		<JournalName>IEEE Transactions on Control Systems Technology</JournalName>
+		<JournalVolume>33</JournalVolume>
+		<JournalPages>1953-1959</JournalPages>
+		<ContributorIds>zod26nas, cal26jon</ContributorIds>
+		<ContributorList>Wang S, Li K, Yan Z, Guo Z, Zhu S, Wen G, Wen S</ContributorList>
+		<Year>2025</Year>
+		<Month>9</Month>
+		<Day />
+		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1109/MSMC.2024.3431789</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Safe Control Against Uncertainty: A Comprehensive Review of Control Barrier Function Strategies</Title>
+		<DOI>10.1109/MSMC.2024.3431789</DOI>
+		<JournalName>IEEE Systems, Man, and Cybernetics Magazine</JournalName>
+		<JournalVolume>11</JournalVolume>
+		<JournalPages>34-47</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Wang S, Wen S</ContributorList>
+		<Year>2025</Year>
+		<Month>1</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.3390/math14142647</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Data-Driven Optimal Tracking Control for Unknown Heterogeneous Linear Systems with Finite-Time Parameter Estimation</Title>
+		<DOI>10.3390/math14142647</DOI>
+		<JournalName>Mathematics</JournalName>
+		<JournalVolume>14</JournalVolume>
+		<JournalPages>2647</JournalPages>
+		<ContributorIds>zod26nas</ContributorIds>
+		<ContributorList>Mao P, Wang S</ContributorList>
+		<Year>2026</Year>
+		<Month>7</Month>
+		<Day>21</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1107/S0108767305080025</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -3384,7 +3673,7 @@
 		<JournalName>PLOS Computational Biology</JournalName>
 		<JournalVolume>18</JournalVolume>
 		<JournalPages>e1010174</JournalPages>
-		<ContributorIds>zod26nas, taz23zir</ContributorIds>
+		<ContributorIds>taz23zir</ContributorIds>
 		<ContributorList>Wang S, García-Seisdedos D, Prakash A, Kundu DJ, Collins A, George N, Fexova S, Moreno P, Papatheodorou I, Jones AR, Vizcaíno JA</ContributorList>
 		<Year>2022</Year>
 		<Month>6</Month>
@@ -3690,7 +3979,7 @@
 		<JournalName>bioRxiv</JournalName>
 		<JournalVolume />
 		<JournalPages />
-		<ContributorIds>zod26nas, taz23zir</ContributorIds>
+		<ContributorIds>taz23zir</ContributorIds>
 		<ContributorList>Wang S, Collins A, Prakash A, Fexova S, Papatheodorou I, Jones AR, Vizcaíno JA</ContributorList>
 		<Year>2023</Year>
 		<Month>11</Month>
@@ -3707,7 +3996,7 @@
 		<JournalName>Journal of Proteome Research</JournalName>
 		<JournalVolume>23</JournalVolume>
 		<JournalPages>1948-1959</JournalPages>
-		<ContributorIds>zod26nas, taz23zir</ContributorIds>
+		<ContributorIds>taz23zir</ContributorIds>
 		<ContributorList>Wang S, Collins A, Prakash A, Fexova S, Papatheodorou I, Jones AR, Vizcaíno JA</ContributorList>
 		<Year>2024</Year>
 		<Month>5</Month>
@@ -17534,7 +17823,7 @@
 		<JournalName>Nucleic Acids Research</JournalName>
 		<JournalVolume>54</JournalVolume>
 		<JournalPages>D147-D157</JournalPages>
-		<ContributorIds>zod26nas, taz23zir, zof26lod</ContributorIds>
+		<ContributorIds>taz23zir, zof26lod</ContributorIds>
 		<ContributorList>Madrigal P, Thanki AS, Fexova S, Yu ID, Chatzigeorgiou A, Zucchi I, Marugan Calles JC, Vilmovsky L, Khen A, Zhao L, Erdos K, Kurri SR, Selvakumar S, Kumbham U, Prakash A, Wang S, Green A, Ribas CE, Sweeney B, Alegbe T, Suveges D, Hemrom A, Gomez Gutierrez DE, Insua S, Jeffryes M, Pearce M, Basutkar P, Kaforou M, Cunnington A, Levin M, Kumari S, Ware D, Goutte-Gattat D, Röper K, Brown NH, Hu Y, Perrimon N, Papatheodorou I, Brazma A, Hermjakob H, Harrison M, Ocaña D, Ochoa D, McDonagh EM, Bateman A, Keane T, Vizcaíno JA, Ernst C</ContributorList>
 		<Year>2025</Year>
 		<Month>12</Month>
@@ -44940,23 +45229,6 @@
 		<Year>2024</Year>
 		<Month>12</Month>
 		<Day>21</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1093/ismeco/ycaf094</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>KSGP 3.1: improved taxonomic annotation of Archaea communities using LotuS2, the genome taxonomy database and RNAseq data</Title>
-		<DOI>10.1093/ismeco/ycaf094</DOI>
-		<JournalName>ISME Communications</JournalName>
-		<JournalVolume>5</JournalVolume>
-		<JournalPages />
-		<ContributorIds>hildebrf, fritsche, hildebra</ContributorIds>
-		<ContributorList>Grant A, Aleidan A, Davies CS, Udochi SC, Fritscher J, Bahram M, Hildebrand F</ContributorList>
-		<Year>2025</Year>
-		<Month>1</Month>
-		<Day />
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
