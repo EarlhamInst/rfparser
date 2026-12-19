@@ -509,7 +509,7 @@
 		<Year>2005</Year>
 		<Month>8</Month>
 		<Day>23</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1080/08927020500065850</id>
@@ -1107,40 +1107,6 @@
 		<Year>2024</Year>
 		<Month>12</Month>
 		<Day>5</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1016/j.margen.2016.06.003</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Targeted sequencing for high-resolution evolutionary analyses following genome duplication in salmonid fish: Proof of concept for key components of the insulin-like growth factor axis</Title>
-		<DOI>10.1016/j.margen.2016.06.003</DOI>
-		<JournalName>Marine Genomics</JournalName>
-		<JournalVolume>30</JournalVolume>
-		<JournalPages>15-26</JournalPages>
-		<ContributorIds>shawr</ContributorIds>
-		<ContributorList>Lappin FM, Shaw RL, Macqueen DJ</ContributorList>
-		<Year>2016</Year>
-		<Month>12</Month>
-		<Day />
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1111/2041-210x.70338</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Data‐ and code‐archiving in the British Ecological Society journals: Present status and recommendations for future improvements</Title>
-		<DOI>10.1111/2041-210x.70338</DOI>
-		<JournalName>Methods in Ecology and Evolution</JournalName>
-		<JournalVolume>17</JournalVolume>
-		<JournalPages>1954-1966</JournalPages>
-		<ContributorIds>shawr</ContributorIds>
-		<ContributorList>Cooper N, the BES Data and Code Hackathon Group</ContributorList>
-		<Year>2026</Year>
-		<Month>6</Month>
-		<Day>2</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -2447,7 +2413,7 @@
 		<JournalName>Nature Methods</JournalName>
 		<JournalVolume>14</JournalVolume>
 		<JournalPages>1063-1071</JournalPages>
-		<ContributorIds>garrido, quince</ContributorIds>
+		<ContributorIds>quince</ContributorIds>
 		<ContributorList>Sczyrba A, Hofmann P, Belmann P, Koslicki D, Janssen S, Dröge J, Gregor I, Majda S, Fiedler J, Dahms E, Bremges A, Fritz A, Garrido-Oter R, Jørgensen TS, Shapiro N, Blood PD, Gurevich A, Bai Y, Turaev D, DeMaere MZ, Chikhi R, Nagarajan N, Quince C, Meyer F, Balvočiūtė M, Hansen LH, Sørensen SJ, Chia BKH, Denis B, Froula JL, Wang Z, Egan R, Don Kang D, Cook JJ, Deltel C, Beckstette M, Lemaitre C, Peterlongo P, Rizk G, Lavenier D, Wu Y, Singer SW, Jain C, Strous M, Klingenberg H, Meinicke P, Barton MD, Lingner T, Lin H, Liao Y, Silva GGZ, Cuevas DA, Edwards RA, Saha S, Piro VC, Renard BY, Pop M, Klenk H, Göker M, Kyrpides NC, Woyke T, Vorholt JA, Schulze-Lefert P, Rubin EM, Darling AE, Rattei T, McHardy AC</ContributorList>
 		<Year>2017</Year>
 		<Month>10</Month>
@@ -16516,7 +16482,7 @@
 		<Year>2026</Year>
 		<Month>7</Month>
 		<Day>8</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1145/3748522.3779958</id>
@@ -17058,7 +17024,7 @@
 		<JournalName>Nature Microbiology</JournalName>
 		<JournalVolume>9</JournalVolume>
 		<JournalPages>1117-1129</JournalPages>
-		<ContributorIds>garrido</ContributorIds>
+		<ContributorIds />
 		<ContributorList>Ordon J, Thouin J, Nakano RT, Ma K, Zhang P, Huettel B, Garrido-Oter R, Schulze-Lefert P</ContributorList>
 		<Year>2024</Year>
 		<Month>3</Month>
@@ -17075,7 +17041,7 @@
 		<JournalName>Cell Host &amp;amp; Microbe</JournalName>
 		<JournalVolume>32</JournalVolume>
 		<JournalPages>543-556.e6</JournalPages>
-		<ContributorIds>garrido</ContributorIds>
+		<ContributorIds />
 		<ContributorList>Loo EP, Durán P, Pang TY, Westhoff P, Deng C, Durán C, Lercher M, Garrido-Oter R, Frommer WB</ContributorList>
 		<Year>2024</Year>
 		<Month>4</Month>
@@ -17092,7 +17058,7 @@
 		<JournalName>Nature Microbiology</JournalName>
 		<JournalVolume>9</JournalVolume>
 		<JournalPages>2774-2784</JournalPages>
-		<ContributorIds>garrido</ContributorIds>
+		<ContributorIds />
 		<ContributorList>Northen TR, Kleiner M, Torres M, Kovács ÁT, Nicolaisen MH, Krzyżanowska DM, Sharma S, Lund G, Jelsbak L, Baars O, Kindtler NL, Wippel K, Dinesen C, Ferrarezi JA, Marian M, Pioppi A, Xu X, Andersen T, Geldner N, Schulze-Lefert P, Vorholt JA, Garrido-Oter R</ContributorList>
 		<Year>2024</Year>
 		<Month>10</Month>
@@ -17126,7 +17092,7 @@
 		<JournalName>Nature Plants</JournalName>
 		<JournalVolume>11</JournalVolume>
 		<JournalPages>612-631</JournalPages>
-		<ContributorIds>garrido</ContributorIds>
+		<ContributorIds />
 		<ContributorList>Ordon J, Logemann E, Maier L, Lee T, Dahms E, Oosterwijk A, Flores-Uribe J, Miyauchi S, Paoli L, Stolze SC, Nakagami H, Felix G, Garrido-Oter R, Ma K, Schulze-Lefert P</ContributorList>
 		<Year>2025</Year>
 		<Month>2</Month>
@@ -17143,7 +17109,7 @@
 		<JournalName>Cell</JournalName>
 		<JournalVolume>188</JournalVolume>
 		<JournalPages>3152-3166.e16</JournalPages>
-		<ContributorIds>garrido</ContributorIds>
+		<ContributorIds />
 		<ContributorList>Zhang J, Wang B, Xu H, Liu W, Yu J, Wang Q, Yu H, Wei J, Dai R, Zhou J, He Y, Zou D, Yang J, Ban X, Hu Q, Meng X, Liu Y, Wang B, Hu B, Wang M, Xin P, Chu J, Li C, Garrido-Oter R, Yu P, van Dijk ADJ, Dong L, Bouwmeester H, Gao S, Huang A, Chu C, Li J, Bai Y</ContributorList>
 		<Year>2025</Year>
 		<Month>6</Month>
@@ -17160,7 +17126,7 @@
 		<JournalName>bioRxiv</JournalName>
 		<JournalVolume />
 		<JournalPages />
-		<ContributorIds>garrido</ContributorIds>
+		<ContributorIds />
 		<ContributorList>Parween S, Nagarajan AP, Alghamdi AK, Eida AA, Lafi FF, Albanna L, Salem N, Abu-Irmaileh B, Pirzada ZA, Siddique S, Garrido-Oter R, Schulze-Lefert P, Saad MM, Hirt H</ContributorList>
 		<Year>2025</Year>
 		<Month>8</Month>
@@ -17177,7 +17143,7 @@
 		<JournalName>Nature Microbiology</JournalName>
 		<JournalVolume>10</JournalVolume>
 		<JournalPages>2363-2364</JournalPages>
-		<ContributorIds>garrido</ContributorIds>
+		<ContributorIds />
 		<ContributorList>Garrido-Oter R</ContributorList>
 		<Year>2025</Year>
 		<Month>9</Month>
@@ -17194,7 +17160,7 @@
 		<JournalName>mSystems</JournalName>
 		<JournalVolume>10</JournalVolume>
 		<JournalPages />
-		<ContributorIds>garrido</ContributorIds>
+		<ContributorIds />
 		<ContributorList>Guan R, Garrido-Oter R</ContributorList>
 		<Year>2025</Year>
 		<Month>10</Month>
@@ -18146,7 +18112,7 @@
 		<JournalName>Molecular Ecology</JournalName>
 		<JournalVolume>34</JournalVolume>
 		<JournalPages />
-		<ContributorIds>shawr, ethering, haertyw</ContributorIds>
+		<ContributorIds>ethering, haertyw</ContributorIds>
 		<ContributorList>Shaw R, MacPherson J, Kitchener AC, Etherington GJ, Haerty W</ContributorList>
 		<Year>2025</Year>
 		<Month>9</Month>
@@ -19982,7 +19948,7 @@
 		<JournalName>bioRxiv</JournalName>
 		<JournalVolume />
 		<JournalPages />
-		<ContributorIds>shawr, ethering, haertyw</ContributorIds>
+		<ContributorIds>ethering, haertyw</ContributorIds>
 		<ContributorList>Shaw R, MacPherson J, Kitchener AC, Etherington GJ, Haerty W</ContributorList>
 		<Year>2024</Year>
 		<Month>11</Month>
@@ -23745,7 +23711,7 @@
 		<JournalName>Journal of Heredity</JournalName>
 		<JournalVolume>113</JournalVolume>
 		<JournalPages>500-515</JournalPages>
-		<ContributorIds>ethering, duf26ror, shawr, haertyw</ContributorIds>
+		<ContributorIds>ethering, duf26ror, haertyw</ContributorIds>
 		<ContributorList>Etherington GJ, Ciezarek A, Shaw R, Michaux J, Croose E, Haerty W, Di Palma F</ContributorList>
 		<Year>2022</Year>
 		<Month>8</Month>
@@ -25097,7 +25063,7 @@
 		<JournalName>bioRxiv</JournalName>
 		<JournalVolume />
 		<JournalPages />
-		<ContributorIds>ethering, duf26ror, shawr, haertyw</ContributorIds>
+		<ContributorIds>ethering, duf26ror, haertyw</ContributorIds>
 		<ContributorList>Etherington GJ, Ciezarek A, Shaw R, Michaux J, Croose E, Haerty W, Di Palma F</ContributorList>
 		<Year>2021</Year>
 		<Month>12</Month>
@@ -29054,7 +29020,7 @@
 		<Year>2014</Year>
 		<Month>9</Month>
 		<Day>22</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/gbe/evu164</id>
@@ -29309,7 +29275,7 @@
 		<Year>2013</Year>
 		<Month>12</Month>
 		<Day>5</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1128/jb.00798-13</id>
@@ -31116,7 +31082,7 @@
 		<Year>2008</Year>
 		<Month>6</Month>
 		<Day>1</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/j.phytochem.2008.08.003</id>
@@ -36600,7 +36566,7 @@
 		<Year>2016</Year>
 		<Month>2</Month>
 		<Day>26</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1080/19490976.2016.1186334</id>
@@ -38130,7 +38096,7 @@
 		<Year>2017</Year>
 		<Month>11</Month>
 		<Day />
-		<OpenAccess>Gold Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1186/s12870-017-1155-7</id>
@@ -38249,7 +38215,7 @@
 		<Year>2018</Year>
 		<Month>1</Month>
 		<Day>23</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1186/s12864-018-4436-0</id>
@@ -45093,7 +45059,7 @@
 		<Year>2023</Year>
 		<Month>8</Month>
 		<Day>7</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/plphys/kiae429</id>
