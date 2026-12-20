@@ -257,40 +257,6 @@
 		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1016/j.ins.2020.01.022</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Event-triggered distributed control for synchronization of multiple memristive neural networks under cyber-physical attacks</Title>
-		<DOI>10.1016/j.ins.2020.01.022</DOI>
-		<JournalName>Information Sciences</JournalName>
-		<JournalVolume>518</JournalVolume>
-		<JournalPages>361-375</JournalPages>
-		<ContributorIds>zod26nas</ContributorIds>
-		<ContributorList>Wang S, Cao Y, Huang T, Chen Y, Wen S</ContributorList>
-		<Year>2020</Year>
-		<Month>5</Month>
-		<Day />
-		<OpenAccess>No Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1016/j.neunet.2020.03.014</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Exponential synchronization of memristive neural networks with time-varying delays via quantized sliding-mode control</Title>
-		<DOI>10.1016/j.neunet.2020.03.014</DOI>
-		<JournalName>Neural Networks</JournalName>
-		<JournalVolume>126</JournalVolume>
-		<JournalPages>163-169</JournalPages>
-		<ContributorIds>zod26nas</ContributorIds>
-		<ContributorList>Sun B, Wang S, Cao Y, Guo Z, Huang T, Wen S</ContributorList>
-		<Year>2020</Year>
-		<Month>6</Month>
-		<Day />
-		<OpenAccess>No Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1109/tnnls.2021.3107550</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -4137,23 +4103,6 @@
 		<Year>2015</Year>
 		<Month>3</Month>
 		<Day>25</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.3389/fmicb.2015.01481</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Microbial Metabolism Shifts Towards an Adverse Profile with Supplementary Iron in the TIM-2 In vitro Model of the Human Colon</Title>
-		<DOI>10.3389/fmicb.2015.01481</DOI>
-		<JournalName>Frontiers in Microbiology</JournalName>
-		<JournalVolume>6</JournalVolume>
-		<JournalPages />
-		<ContributorIds>taf25bik</ContributorIds>
-		<ContributorList>Kortman GAM, Dutilh BE, Maathuis AJH, Engelke UF, Boekhorst J, Keegan KP, Nielsen FGG, Betley J, Weir JC, Kingsbury Z, Kluijtmans LAJ, Swinkels DW, Venema K, Tjalsma H</ContributorList>
-		<Year>2016</Year>
-		<Month>1</Month>
-		<Day>6</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -8987,25 +8936,6 @@
 		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1016/S0065-308X(07)65002-7</id>
-		<Organisation>EI</Organisation>
-		<Category>Book chapter</Category>
-		<CategoryID>2</CategoryID>
-		<Title>Structure and Content of the Entamoeba histolytica Genome</Title>
-		<DOI>10.1016/S0065-308X(07)65002-7</DOI>
-		<JournalName />
-		<BookTitle>Advances in Parasitology Volume 65</BookTitle>
-		<SeriesTitle>Advances in Parasitology</SeriesTitle>
-		<JournalVolume />
-		<JournalPages>51-190</JournalPages>
-		<ContributorIds>halln</ContributorIds>
-		<ContributorList>Clark C, Alsmark U, Tazreiter M, Saito‐Nakano Y, Ali V, Marion S, Weber C, Mukherjee C, Bruchhaus I, Tannich E, Leippe M, Sicheritz‐Ponten T, Foster P, Samuelson J, Noël C, Hirt R, Embley T, Gilchrist C, Mann B, Singh U, Ackers J, Bhattacharya S, Bhattacharya A, Lohia A, Guillén N, Duchêne M, Nozaki T, Hall N</ContributorList>
-		<Year>2007</Year>
-		<Month />
-		<Day />
-		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1242/jeb.001370</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -9021,23 +8951,6 @@
 		<Month>5</Month>
 		<Day>1</Day>
 		<OpenAccess>No Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/nature07306</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>The genome of the simian and human malaria parasite Plasmodium knowlesi</Title>
-		<DOI>10.1038/nature07306</DOI>
-		<JournalName>Nature</JournalName>
-		<JournalVolume>455</JournalVolume>
-		<JournalPages>799-803</JournalPages>
-		<ContributorIds>halln</ContributorIds>
-		<ContributorList>Pain A, Böhme U, Berry AE, Mungall K, Finn RD, Jackson AP, Mourier T, Mistry J, Pasini EM, Aslett MA, Balasubrammaniam S, Borgwardt K, Brooks K, Carret C, Carver TJ, Cherevach I, Chillingworth T, Clark TG, Galinski MR, Hall N, Harper D, Harris D, Hauser H, Ivens A, Janssen CS, Keane T, Larke N, Lapp S, Marti M, Moule S, Meyer IM, Ormond D, Peters N, Sanders M, Sanders S, Sargeant TJ, Simmonds M, Smith F, Squares R, Thurston S, Tivey AR, Walker D, White B, Zuiderwijk E, Churcher C, Quail MA, Cowman AF, Turner CMR, Rajandream MA, Kocken CHM, Thomas AW, Newbold CI, Barrell BG, Berriman M</ContributorList>
-		<Year>2008</Year>
-		<Month>10</Month>
-		<Day />
-		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/molbev/msm238</id>
@@ -10009,7 +9922,7 @@
 		<Year>2002</Year>
 		<Month>11</Month>
 		<Day />
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1038/sj.hdy.6800305</id>
@@ -10044,40 +9957,6 @@
 		<Month>7</Month>
 		<Day>7</Day>
 		<OpenAccess>No Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1111/j.1365-294x.2005.02688.x</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Pre‐reproductive isolation as a consequence of allopatric differentiation between populations of Drosophila melanogaster</Title>
-		<DOI>10.1111/j.1365-294x.2005.02688.x</DOI>
-		<JournalName>Molecular Ecology</JournalName>
-		<JournalVolume>14</JournalVolume>
-		<JournalPages>3801-3807</JournalPages>
-		<ContributorIds>haertyw</ContributorIds>
-		<ContributorList>HAERTY W, LESBATS M, CAPY P</ContributorList>
-		<Year>2005</Year>
-		<Month>9</Month>
-		<Day>7</Day>
-		<OpenAccess>No Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1093/molbev/msl033</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Gene Regulation Divergence Is a Major Contributor to the Evolution of Dobzhansky–Muller Incompatibilities between Species of Drosophila</Title>
-		<DOI>10.1093/molbev/msl033</DOI>
-		<JournalName>Molecular Biology and Evolution</JournalName>
-		<JournalVolume>23</JournalVolume>
-		<JournalPages>1707-1714</JournalPages>
-		<ContributorIds>haertyw</ContributorIds>
-		<ContributorList>Haerty W, Singh RS</ContributorList>
-		<Year>2006</Year>
-		<Month>6</Month>
-		<Day>6</Day>
-		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1163/156853907781476445</id>
@@ -20075,23 +19954,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1101/2024.09.25.614935</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>A haplotype-resolved chromosome-level genome assembly of Urochloa decumbens cv. Basilisk resolves its allopolyploid ancestry and composition</Title>
-		<DOI>10.1101/2024.09.25.614935</DOI>
-		<JournalName>bioRxiv</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>fraser, irishn, barkert, vknitlho, durrant, gor23toz, kaithakg, swarbred, devegaj</ContributorIds>
-		<ContributorList>Ryan C, Fraser F, Irish N, Barker T, Knitlhoffer V, Durrant A, Reynolds G, Kaithakottil G, Swarbreck D, De Vega JJ</ContributorList>
-		<Year>2024</Year>
-		<Month>9</Month>
-		<Day>26</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1007/s10905-024-09862-x</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -24453,7 +24315,7 @@
 		<Year>2018</Year>
 		<Month>1</Month>
 		<Day>1</Day>
-		<OpenAccess>Bronze Open Access</OpenAccess>
+		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1101/2021.12.24.474111</id>
@@ -25255,7 +25117,7 @@
 		<Year>2021</Year>
 		<Month>5</Month>
 		<Day>17</Day>
-		<OpenAccess>Bronze Open Access</OpenAccess>
+		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1002/fes3.292</id>
@@ -27656,57 +27518,6 @@
 		<ContributorList>Schiessl K, Lilley JL, Lee T, Tamvakis I, Kohlen W, Bailey PC, Thomas A, Luptak J, Ramakrishnan K, Carpenter MD, Mysore KS, Wen J, Ahnert S, Grieneisen VA, Oldroyd GE</ContributorList>
 		<Year>2019</Year>
 		<Month>11</Month>
-		<Day />
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/s42003-019-0546-8</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Tpz1TPP1 prevents telomerase activation and protects telomeres by modulating the Stn1-Ten1 complex in fission yeast</Title>
-		<DOI>10.1038/s42003-019-0546-8</DOI>
-		<JournalName>Communications Biology</JournalName>
-		<JournalVolume>2</JournalVolume>
-		<JournalPages />
-		<ContributorIds />
-		<ContributorList>Mennie AK, Moser BA, Hoyle A, Low RS, Tanaka K, Nakamura TM</ContributorList>
-		<Year>2019</Year>
-		<Month>8</Month>
-		<Day>7</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/s41588-019-0393-z</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Tracing the ancestry of modern bread wheats</Title>
-		<DOI>10.1038/s41588-019-0393-z</DOI>
-		<JournalName>Nature Genetics</JournalName>
-		<JournalVolume>51</JournalVolume>
-		<JournalPages>905-911</JournalPages>
-		<ContributorIds>devegaj</ContributorIds>
-		<ContributorList>Wheat and Barley Legacy for Breeding Improvement (WHEALBI) consortium, Pont C, Leroy T, Seidel M, Tondelli A, Duchemin W, Armisen D, Lang D, Bustos-Korts D, Goué N, Balfourier F, Molnár-Láng M, Lage J, Kilian B, Özkan H, Waite D, Dyer S, Letellier T, Alaux M, Russell J, Keller B, van Eeuwijk F, Spannagl M, Mayer KFX, Waugh R, Stein N, Cattivelli L, Haberer G, Charmet G, Salse J</ContributorList>
-		<Year>2019</Year>
-		<Month>5</Month>
-		<Day />
-		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1016/j.scitotenv.2019.06.152</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Smart forage selection could significantly improve soil health in the tropics</Title>
-		<DOI>10.1016/j.scitotenv.2019.06.152</DOI>
-		<JournalName>Science of The Total Environment</JournalName>
-		<JournalVolume>688</JournalVolume>
-		<JournalPages>609-621</JournalPages>
-		<ContributorIds />
-		<ContributorList>Horrocks C, Arango J, Arevalo A, Nuñez J, Cardoso J, Dungait J</ContributorList>
-		<Year>2019</Year>
-		<Month>10</Month>
 		<Day />
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
@@ -30506,40 +30317,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1101/217828</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>Hidden variation in polyploid wheat drives local adaptation</Title>
-		<DOI>10.1101/217828</DOI>
-		<JournalName>bioRxiv</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>rusholmr, halln, halla</ContributorIds>
-		<ContributorList>Gardiner L, Joynson R, Omony J, Rusholme-Pilcher R, Olohan L, Lang D, Bai C, Hawkesford M, Salt D, Spannagl M, Mayer F, Kenny J, Bevan M, Hall N, Hall A</ContributorList>
-		<Year>2017</Year>
-		<Month>11</Month>
-		<Day>10</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1101/257006</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>The evolutionary dynamics of microRNAs in domestic mammals</Title>
-		<DOI>10.1101/257006</DOI>
-		<JournalName>bioRxiv</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>haertyw</ContributorIds>
-		<ContributorList>Penso-Dolfin L, Moxon S, Haerty W, Di Palma F</ContributorList>
-		<Year>2018</Year>
-		<Month>1</Month>
-		<Day>31</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1101/229096</id>
 		<Organisation>EI</Organisation>
 		<Category>PrePrint</Category>
@@ -31272,23 +31049,6 @@
 		<Month />
 		<Day />
 		<OpenAccess>No Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/nmeth.1361</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Accurate determination of microbial diversity from 454 pyrosequencing data</Title>
-		<DOI>10.1038/nmeth.1361</DOI>
-		<JournalName>Nature Methods</JournalName>
-		<JournalVolume>6</JournalVolume>
-		<JournalPages>639-641</JournalPages>
-		<ContributorIds>quince, halln</ContributorIds>
-		<ContributorList>Quince C, Lanzén A, Curtis TP, Davenport RJ, Hall N, Head IM, Read LF, Sloan WT</ContributorList>
-		<Year>2009</Year>
-		<Month>8</Month>
-		<Day>9</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1139/G09-073</id>
@@ -35971,7 +35731,7 @@
 		<Year>2016</Year>
 		<Month>3</Month>
 		<Day>21</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1371/journal.pone.0149035</id>
@@ -39953,23 +39713,6 @@
 		<Year>2019</Year>
 		<Month>6</Month>
 		<Day>20</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/s41438-019-0151-5</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Combining computer vision and deep learning to enable ultra-scale aerial phenotyping and precision agriculture: A case study of lettuce production</Title>
-		<DOI>10.1038/s41438-019-0151-5</DOI>
-		<JournalName>Horticulture Research</JournalName>
-		<JournalVolume>6</JournalVolume>
-		<JournalPages />
-		<ContributorIds>applegac, bauera, bostroma, jball, zhouj</ContributorIds>
-		<ContributorList>Bauer A, Bostrom AG, Ball J, Applegate C, Cheng T, Laycock S, Rojas SM, Kirwan J, Zhou J</ContributorList>
-		<Year>2019</Year>
-		<Month>6</Month>
-		<Day>1</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
