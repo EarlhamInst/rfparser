@@ -35,20 +35,54 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1101/2025.11.12.688105</id>
+		<id>10.64898/2026.08.12.744548</id>
 		<Organisation>EI</Organisation>
 		<Category>PrePrint</Category>
 		<CategoryID>124</CategoryID>
-		<Title>A comprehensive AMR genotype-phenotype database (CABBAGE)</Title>
-		<DOI>10.1101/2025.11.12.688105</DOI>
+		<Title>An Integrated Atlas of the Human Kidney Spanning Health and Disease</Title>
+		<DOI>10.64898/2026.08.12.744548</DOI>
 		<JournalName>bioRxiv</JournalName>
 		<JournalVolume />
 		<JournalPages />
 		<ContributorIds>sar26cez</ContributorIds>
-		<ContributorList>Dickens E, Derelle R, Beardmore R, Suresh A, Uplekar S, Azov AG, Gurbich TA, El Houdaigui B, Keatley J, Ochkalova S, Koci O, Rahman NM, Shivalikanjli A, Winterbottom A, Yordanova G, Parkinson H, Yates AD, Finn RD, Lees JA, Chindelevitch L</ContributorList>
-		<Year>2025</Year>
+		<ContributorList>Stasinos K, Wang H, Predeus AV, Richoz N, Menon R, Thokadiwala M, Zhu Y, Tian R, Zhou W, Chatzigeorgiou A, Yordanova G, Zucchi I, Laszik Z, Mueller MF, The Human Cell Atlas Kidney Bionetwork, Subramanian A, Greka A, Regev A, Kretzler M, Marioni J, Luecken MD, Clatworthy M, Teichmann SA, He P</ContributorList>
+		<Year>2026</Year>
+		<Month>8</Month>
+		<Day>14</Day>
+		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1093/nar/gkag780</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>A comprehensive AMR genotype–phenotype database (CABBAGE)</Title>
+		<DOI>10.1093/nar/gkag780</DOI>
+		<JournalName>Nucleic Acids Research</JournalName>
+		<JournalVolume>54</JournalVolume>
+		<JournalPages />
+		<ContributorIds>sar26cez</ContributorIds>
+		<ContributorList>Dickens E, Derelle R, Beardmore R, Suresh A, Uplekar S, Azov AG, Gurbich TA, Houdaigui BE, Keatley J, Ochkalova S, Koci O, Rahman NM, Shivalikanjli A, Winterbottom A, Yordanova G, Parkinson H, Yates AD, Finn RD, Lees JA, Chindelevitch L</ContributorList>
+		<Year>2026</Year>
+		<Month>8</Month>
+		<Day>24</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1093/nar/gkag1238</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>The molecular phenotypes of null alleles in cells (MorPhiC) data resource</Title>
+		<DOI>10.1093/nar/gkag1238</DOI>
+		<JournalName>Nucleic Acids Research</JournalName>
+		<JournalVolume />
+		<JournalPages />
+		<ContributorIds>sar26cez</ContributorIds>
+		<ContributorList>Wilson R, Orges Koci A, Shivalikanjli A, Vidović D, Yordanova G, Marengo G, Bhandari R, Burdett A, Cacheiro P, Flores J, Fukuda B, Hung L, McKeever P, Peña Estrada JF, Pilarczyk M, Ross NC, The MorPhiC Consortium, Hsu L, Liu S, Shen S, Sun W, Yu B, Adli M, Bai T, Burridge PW, Fu Y, Gibbons G, Hemis B, Kirsammer G, Neyisci O, Xing D, Yue F, Yu S, Hu N, Huangfu D, Liu D, Wang X, Williams B, Zhao J, Zhong A, Zhou T, Engreitz J, Everitt A, Gschwind AR, Kundaje A, Liu N, Mo AY, Oro AE, Qiu X, Diniz JA, Baker D, Choudhary A, Flynn WF, Kendra A, Li S, Lorig C, McDonough JA, Carrillo AM, Pellegrino E, Poirion OB, Robson P, Skarnes WC, White BS, Borah AA, Doty A, Gilbert LA, Huebner AJ, Preetham A, Li S, Li Z, Shojaie A, Schürer SC, Smedley D, Yeung KY, Parkinson H, Schürer SC</ContributorList>
+		<Year>2026</Year>
 		<Month>11</Month>
-		<Day>13</Day>
+		<Day>26</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -2649,13 +2683,13 @@
 		<Title>REMAG: recovery of eukaryotic genomes from metagenomic data using non-contrastive self-supervised learning</Title>
 		<DOI>10.1093/bioinformatics/btag901</DOI>
 		<JournalName>Bioinformatics</JournalName>
-		<JournalVolume />
+		<JournalVolume>42</JournalVolume>
 		<JournalPages />
 		<ContributorIds>raguidea, warring, hildebrf, quince</ContributorIds>
 		<ContributorList>Gómez-Pérez D, Raguideau S, Warring S, James R, Doré H, Marbouty M, Maignien L, Hildebrand F, Quince C</ContributorList>
 		<Year>2026</Year>
-		<Month>12</Month>
-		<Day>1</Day>
+		<Month>11</Month>
+		<Day>30</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -21153,6 +21187,23 @@
 		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1101/2024.10.30.621102</id>
+		<Organisation>EI</Organisation>
+		<Category>PrePrint</Category>
+		<CategoryID>124</CategoryID>
+		<Title>Characterisation of the historic demographic decline of the British European polecat population</Title>
+		<DOI>10.1101/2024.10.30.621102</DOI>
+		<JournalName>bioRxiv</JournalName>
+		<JournalVolume />
+		<JournalPages />
+		<ContributorIds>ethering, haertyw</ContributorIds>
+		<ContributorList>Shaw R, MacPherson J, Kitchener AC, Etherington GJ, Haerty W</ContributorList>
+		<Year>2024</Year>
+		<Month>11</Month>
+		<Day>3</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1099/acmi.0.000910.v1</id>
 		<Organisation>EI</Organisation>
 		<Category>PrePrint</Category>
@@ -23876,6 +23927,23 @@
 		<Year>2022</Year>
 		<Month>9</Month>
 		<Day>22</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1016/j.eururo.2022.05.007</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Rare Germline Variants Are Associated with Rapid Biochemical Recurrence After Radical Prostate Cancer Treatment: A Pan Prostate Cancer Group Study</Title>
+		<DOI>10.1016/j.eururo.2022.05.007</DOI>
+		<JournalName>European Urology</JournalName>
+		<JournalVolume>82</JournalVolume>
+		<JournalPages>201-211</JournalPages>
+		<ContributorIds>brewerd</ContributorIds>
+		<ContributorList>Burns D, Anokian E, Saunders EJ, Bristow RG, Fraser M, Reimand J, Schlomm T, Sauter G, Brors B, Korbel J, Weischenfeldt J, Waszak SM, Corcoran NM, Jung C, Pope BJ, Hovens CM, Cancel-Tassin G, Cussenot O, Loda M, Sander C, Hayes VM, Dalsgaard Sorensen K, Lu Y, Hamdy FC, Foster CS, Gnanapragasam V, Butler A, Lynch AG, Massie CE, Woodcock DJ, Cooper CS, Wedge DC, Brewer DS, Kote-Jarai Z, Eeles RA</ContributorList>
+		<Year>2022</Year>
+		<Month>8</Month>
+		<Day />
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -27778,6 +27846,23 @@
 		<Year>2020</Year>
 		<Month>5</Month>
 		<Day>14</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1111/ppl.13227</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Photoprotection and optimization of sucrose usage contribute to faster recovery of photosynthesis after water deficit at high temperatures in wheat</Title>
+		<DOI>10.1111/ppl.13227</DOI>
+		<JournalName>Physiologia Plantarum</JournalName>
+		<JournalVolume>172</JournalVolume>
+		<JournalPages>615-628</JournalPages>
+		<ContributorIds />
+		<ContributorList>Correia PMP, da Silva AB, Roitsch T, Carmo‐Silva E, Marques da Silva J</ContributorList>
+		<Year>2020</Year>
+		<Month>10</Month>
+		<Day>26</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -46086,6 +46171,40 @@
 		<Year>2024</Year>
 		<Month>2</Month>
 		<Day>5</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1002/yea.3919</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Schizosaccharomyces versatilis represents a distinct evolutionary lineage of fission yeast</Title>
+		<DOI>10.1002/yea.3919</DOI>
+		<JournalName>Yeast</JournalName>
+		<JournalVolume>41</JournalVolume>
+		<JournalPages>95-107</JournalPages>
+		<ContributorIds>ethering, haertyw, nieduszc</ContributorIds>
+		<ContributorList>Etherington GJ, Gil EG, Haerty W, Oliferenko S, Nieduszynski CA</ContributorList>
+		<Year>2023</Year>
+		<Month>12</Month>
+		<Day>26</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1101/2024.04.26.591110</id>
+		<Organisation>EI</Organisation>
+		<Category>PrePrint</Category>
+		<CategoryID>124</CategoryID>
+		<Title>Gene pseudogenization in fertility-associated genes in cheetah ( Acinonyx jubatus ), a species with long-term low effective population size</Title>
+		<DOI>10.1101/2024.04.26.591110</DOI>
+		<JournalName>bioRxiv</JournalName>
+		<JournalVolume />
+		<JournalPages />
+		<ContributorIds>jpeers, haertyw, nashw</ContributorIds>
+		<ContributorList>Peers JA, Nash WJ, Haerty W</ContributorList>
+		<Year>2024</Year>
+		<Month>4</Month>
+		<Day>29</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
