@@ -121,23 +121,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1016/j.pt.2012.10.004</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Getting trichy: tools and approaches to interrogating Trichomonas vaginalis in a post-genome world</Title>
-		<DOI>10.1016/j.pt.2012.10.004</DOI>
-		<JournalName>Trends in Parasitology</JournalName>
-		<JournalVolume>29</JournalVolume>
-		<JournalPages>17-25</JournalPages>
-		<ContributorIds>warring</ContributorIds>
-		<ContributorList>Conrad MD, Bradic M, Warring SD, Gorman AW, Carlton JM</ContributorList>
-		<Year>2013</Year>
-		<Month>1</Month>
-		<Day />
-		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1186/1759-8753-5-12</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -1773,23 +1756,6 @@
 		<Month>3</Month>
 		<Day>12</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1016/j.mimet.2012.07.017</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Environmental microbiology through the lens of high-throughput DNA sequencing: Synopsis of current platforms and bioinformatics approaches</Title>
-		<DOI>10.1016/j.mimet.2012.07.017</DOI>
-		<JournalName>Journal of Microbiological Methods</JournalName>
-		<JournalVolume>91</JournalVolume>
-		<JournalPages>106-113</JournalPages>
-		<ContributorIds>quince</ContributorIds>
-		<ContributorList>Logares R, Haverkamp TH, Kumar S, Lanzén A, Nederbragt AJ, Quince C, Kauserud H</ContributorList>
-		<Year>2012</Year>
-		<Month>10</Month>
-		<Day />
-		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/bib/bbs081</id>
@@ -17138,40 +17104,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.18176/JIACI.1008</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Fecal IgE Analyses Reveal a Role for Stratifying Peanut-Allergic Patients</Title>
-		<DOI>10.18176/JIACI.1008</DOI>
-		<JournalName>Journal of Investigational Allergology and Clinical Immunology</JournalName>
-		<JournalVolume>35</JournalVolume>
-		<JournalPages>276-287</JournalPages>
-		<ContributorIds>kar23heg</ContributorIds>
-		<ContributorList>Czolk R, Codreanu-Morel F, de Nies L, Busi S, Halder R, Hunewald O, Boehm T, Hefeng F, De Beaufort C, Wilmes P, Ollert M, Kuehn A</ContributorList>
-		<Year>2025</Year>
-		<Month>7</Month>
-		<Day>22</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/S41586-024-08313-Z</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Diversity and biogeography of the bacterial microbiome in glacier-fed streams</Title>
-		<DOI>10.1038/S41586-024-08313-Z</DOI>
-		<JournalName>Nature</JournalName>
-		<JournalVolume>637</JournalVolume>
-		<JournalPages>622-630</JournalPages>
-		<ContributorIds>kar23heg</ContributorIds>
-		<ContributorList>Ezzat L, Peter H, Bourquin M, Busi SB, Michoud G, Fodelianakis S, Kohler TJ, Lamy T, Geers A, Pramateftaki P, Baier F, Marasco R, Daffonchio D, Deluigi N, Wilmes P, Styllas M, Schön M, Tolosano M, De Staercke V, Battin TJ</ContributorList>
-		<Year>2025</Year>
-		<Month>1</Month>
-		<Day>1</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1128/MSYSTEMS.01137-24</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -28409,23 +28341,6 @@
 		<Year>2019</Year>
 		<Month>11</Month>
 		<Day>9</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1101/575845</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>Regulatory network analysis of Paneth cell and goblet cell enriched gut organoids using transcriptomics approaches</Title>
-		<DOI>10.1101/575845</DOI>
-		<JournalName>bioRxiv</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>haertyw</ContributorIds>
-		<ContributorList>Treveil A, Sudhakar P, Matthews ZJ, Wrzesinski T, Jones EJ, Brooks J, Olbei M, Hautefort I, Hall LJ, Carding SR, Mayer U, Powell PP, Wileman T, Di Palma F, Haerty W, Korcsmáros T</ContributorList>
-		<Year>2019</Year>
-		<Month>3</Month>
-		<Day>13</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
