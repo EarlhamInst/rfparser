@@ -121,6 +121,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1016/j.pt.2012.10.004</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Getting trichy: tools and approaches to interrogating Trichomonas vaginalis in a post-genome world</Title>
+		<DOI>10.1016/j.pt.2012.10.004</DOI>
+		<JournalName>Trends in Parasitology</JournalName>
+		<JournalVolume>29</JournalVolume>
+		<JournalPages>17-25</JournalPages>
+		<ContributorIds>warring</ContributorIds>
+		<ContributorList>Conrad MD, Bradic M, Warring SD, Gorman AW, Carlton JM</ContributorList>
+		<Year>2013</Year>
+		<Month>1</Month>
+		<Day />
+		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1186/1759-8753-5-12</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -1449,7 +1466,7 @@
 		<Year>2008</Year>
 		<Month>7</Month>
 		<Day>24</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/j.jtbi.2008.05.030</id>
@@ -1756,6 +1773,23 @@
 		<Month>3</Month>
 		<Day>12</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1016/j.mimet.2012.07.017</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Environmental microbiology through the lens of high-throughput DNA sequencing: Synopsis of current platforms and bioinformatics approaches</Title>
+		<DOI>10.1016/j.mimet.2012.07.017</DOI>
+		<JournalName>Journal of Microbiological Methods</JournalName>
+		<JournalVolume>91</JournalVolume>
+		<JournalPages>106-113</JournalPages>
+		<ContributorIds>quince</ContributorIds>
+		<ContributorList>Logares R, Haverkamp TH, Kumar S, Lanzén A, Nederbragt AJ, Quince C, Kauserud H</ContributorList>
+		<Year>2012</Year>
+		<Month>10</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/bib/bbs081</id>
@@ -2557,23 +2591,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1101/484642</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>Diversity Converges During Community Assembly In Methanogenic Granules, Suggesting A Biofilm Life-Cycle</Title>
-		<DOI>10.1101/484642</DOI>
-		<JournalName>bioRxiv</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>quince</ContributorIds>
-		<ContributorList>Trego AC, Morabito C, Bourven I, Guibaud G, Mills S, Connelly S, Quince C, Ijaz UZ, Collins G</ContributorList>
-		<Year>2018</Year>
-		<Month>12</Month>
-		<Day>4</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1101/2021.02.24.429166</id>
 		<Organisation>EI</Organisation>
 		<Category>PrePrint</Category>
@@ -3052,40 +3069,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1093/nar/gkx1158</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Expression Atlas: gene and protein expression across multiple studies and organisms</Title>
-		<DOI>10.1093/nar/gkx1158</DOI>
-		<JournalName>Nucleic Acids Research</JournalName>
-		<JournalVolume>46</JournalVolume>
-		<JournalPages>D246-D251</JournalPages>
-		<ContributorIds>taz23zir</ContributorIds>
-		<ContributorList>Papatheodorou I, Fonseca NA, Keays M, Tang YA, Barrera E, Bazant W, Burke M, Füllgrabe A, Fuentes AM, George N, Huerta L, Koskinen S, Mohammed S, Geniza M, Preece J, Jaiswal P, Jarnuczak AF, Huber W, Stegle O, Vizcaino JA, Brazma A, Petryszak R</ContributorList>
-		<Year>2017</Year>
-		<Month>11</Month>
-		<Day>20</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1093/nar/gky964</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>ArrayExpress update – from bulk to single-cell expression data</Title>
-		<DOI>10.1093/nar/gky964</DOI>
-		<JournalName>Nucleic Acids Research</JournalName>
-		<JournalVolume>47</JournalVolume>
-		<JournalPages>D711-D715</JournalPages>
-		<ContributorIds>taz23zir</ContributorIds>
-		<ContributorList>Athar A, Füllgrabe A, George N, Iqbal H, Huerta L, Ali A, Snow C, Fonseca NA, Petryszak R, Papatheodorou I, Sarkans U, Brazma A</ContributorList>
-		<Year>2018</Year>
-		<Month>10</Month>
-		<Day>24</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1101/488643</id>
 		<Organisation>EI</Organisation>
 		<Category>PrePrint</Category>
@@ -3254,23 +3237,6 @@
 		<Month>10</Month>
 		<Day>9</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/s41587-020-00744-z</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Guidelines for reporting single-cell RNA-seq experiments</Title>
-		<DOI>10.1038/s41587-020-00744-z</DOI>
-		<JournalName>Nature Biotechnology</JournalName>
-		<JournalVolume>38</JournalVolume>
-		<JournalPages>1384-1386</JournalPages>
-		<ContributorIds>taz23zir</ContributorIds>
-		<ContributorList>Füllgrabe A, George N, Green M, Nejad P, Aronow B, Fexova SK, Fischer C, Freeberg MA, Huerta L, Morrison N, Scheuermann RH, Taylor D, Vasilevsky N, Clarke L, Gehlenborg N, Kent J, Marioni J, Teichmann S, Brazma A, Papatheodorou I</ContributorList>
-		<Year>2020</Year>
-		<Month>11</Month>
-		<Day>13</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/nar/gkaa979</id>
@@ -3987,23 +3953,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1038/s42255-026-01543-7</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>A data-driven framework reconstructs the molecular continuum of human MASLD progression</Title>
-		<DOI>10.1038/s42255-026-01543-7</DOI>
-		<JournalName>Nature Metabolism</JournalName>
-		<JournalVolume>8</JournalVolume>
-		<JournalPages>1545-1562</JournalPages>
-		<ContributorIds>taz23zir</ContributorIds>
-		<ContributorList>Kamzolas I, Koutsandreas T, Barker CG, Vathrakokoili Pournara A, Weston H, Fujiwara N, Hoshida Y, Anstee QM, Vacca M, Papatheodorou I, Vidal-Puig A, Petsalaki E</ContributorList>
-		<Year>2026</Year>
-		<Month>7</Month>
-		<Day>14</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1186/1471-2105-8-s8-p4</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -4087,23 +4036,6 @@
 		<Month>10</Month>
 		<Day>11</Day>
 		<OpenAccess>Bronze Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1186/1756-0500-6-133</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>The PinkThing for analysing ChIP profiling data in their genomic context</Title>
-		<DOI>10.1186/1756-0500-6-133</DOI>
-		<JournalName>BMC Research Notes</JournalName>
-		<JournalVolume>6</JournalVolume>
-		<JournalPages />
-		<ContributorIds>taf25bik</ContributorIds>
-		<ContributorList>Nielsen FG, Kooyman M, Kensche P, Marks H, Stunnenberg H, Huynen M</ContributorList>
-		<Year>2013</Year>
-		<Month>4</Month>
-		<Day>4</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/j.atg.2014.09.013</id>
@@ -6180,23 +6112,6 @@
 		<Year>2020</Year>
 		<Month>6</Month>
 		<Day>1</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1093/bioinformatics/btaa560</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>BioModels Parameters: a treasure trove of parameter values from published systems biology models</Title>
-		<DOI>10.1093/bioinformatics/btaa560</DOI>
-		<JournalName>Bioinformatics</JournalName>
-		<JournalVolume>36</JournalVolume>
-		<JournalPages>4649-4654</JournalPages>
-		<ContributorIds>cag26fel</ContributorIds>
-		<ContributorList>Glont M, Arankalle C, Tiwari K, Nguyen TVN, Hermjakob H, Malik-Sheriff RS</ContributorList>
-		<Year>2020</Year>
-		<Month>6</Month>
-		<Day>23</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -8787,7 +8702,7 @@
 		<Year>2005</Year>
 		<Month>7</Month>
 		<Day>15</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/nar/gki980</id>
@@ -8957,7 +8872,7 @@
 		<Year>2005</Year>
 		<Month>7</Month>
 		<Day>15</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
+		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/j.gde.2005.09.001</id>
@@ -9110,23 +9025,6 @@
 		<Year>2006</Year>
 		<Month>1</Month>
 		<Day />
-		<OpenAccess>Bronze Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1101/gr.5318106</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Common inheritance of chromosome Ia associated with clonal expansion of Toxoplasma gondii</Title>
-		<DOI>10.1101/gr.5318106</DOI>
-		<JournalName>Genome Research</JournalName>
-		<JournalVolume>16</JournalVolume>
-		<JournalPages>1119-1125</JournalPages>
-		<ContributorIds>halln</ContributorIds>
-		<ContributorList>Khan A, Böhme U, Kelly KA, Adlem E, Brooks K, Simmonds M, Mungall K, Quail MA, Arrowsmith C, Chillingworth T, Churcher C, Harris D, Collins M, Fosker N, Fraser A, Hance Z, Jagels K, Moule S, Murphy L, O'Neil S, Rajandream M, Saunders D, Seeger K, Whitehead S, Mayr T, Xuan X, Watanabe J, Suzuki Y, Wakaguri H, Sugano S, Sugimoto C, Paulsen I, Mackey AJ, Roos DS, Hall N, Berriman M, Barrell B, Sibley LD, Ajioka JW</ContributorList>
-		<Year>2006</Year>
-		<Month>8</Month>
-		<Day>10</Day>
 		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -9538,23 +9436,6 @@
 		<Month>11</Month>
 		<Day>1</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1126/science.1115581</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Plant Circadian Clocks Increase Photosynthesis, Growth, Survival, and Competitive Advantage</Title>
-		<DOI>10.1126/science.1115581</DOI>
-		<JournalName>Science</JournalName>
-		<JournalVolume>309</JournalVolume>
-		<JournalPages>630-633</JournalPages>
-		<ContributorIds>halla</ContributorIds>
-		<ContributorList>Dodd AN, Salathia N, Hall A, Kévei E, Tóth R, Nagy F, Hibberd JM, Millar AJ, Webb AAR</ContributorList>
-		<Year>2005</Year>
-		<Month>7</Month>
-		<Day>22</Day>
-		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1105/tpc.105.039990</id>
@@ -12539,7 +12420,7 @@
 		<Year>2001</Year>
 		<Month />
 		<Day />
-		<OpenAccess>Bronze Open Access</OpenAccess>
+		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/s0888-7543(03)00005-3</id>
@@ -12696,23 +12577,6 @@
 		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1073/pnas.0503346102</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Progressive proximal expansion of the primate X chromosome centromere</Title>
-		<DOI>10.1073/pnas.0503346102</DOI>
-		<JournalName>Proceedings of the National Academy of Sciences</JournalName>
-		<JournalVolume>102</JournalVolume>
-		<JournalPages>10563-10568</JournalPages>
-		<ContributorIds>birdc</ContributorIds>
-		<ContributorList>Schueler MG, Dunn JM, Bird CP, Ross MT, Viggiano L, NISC Comparative Sequencing Program∥, Rocchi M, Willard HF, Green ED</ContributorList>
-		<Year>2005</Year>
-		<Month>7</Month>
-		<Day>19</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1038/ng1710</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -12728,23 +12592,6 @@
 		<Month>12</Month>
 		<Day>25</Day>
 		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/nature04727</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>The DNA sequence and biological annotation of human chromosome 1</Title>
-		<DOI>10.1038/nature04727</DOI>
-		<JournalName>Nature</JournalName>
-		<JournalVolume>441</JournalVolume>
-		<JournalPages>315-321</JournalPages>
-		<ContributorIds>swarbred, jir26vek, birdc</ContributorIds>
-		<ContributorList>Gregory SG, Barlow KF, McLay KE, Kaul R, Swarbreck D, Dunham A, Scott CE, Howe KL, Woodfine K, Spencer CCA, Jones MC, Gillson C, Searle S, Zhou Y, Kokocinski F, McDonald L, Evans R, Phillips K, Atkinson A, Cooper R, Jones C, Hall RE, Andrews TD, Lloyd C, Ainscough R, Almeida JP, Ambrose KD, Anderson F, Andrew RW, Ashwell RIS, Aubin K, Babbage AK, Bagguley CL, Bailey J, Beasley H, Bethel G, Bird CP, Bray-Allen S, Brown JY, Brown AJ, Buckley D, Burton J, Bye J, Carder C, Chapman JC, Clark SY, Clarke G, Clee C, Cobley V, Collier RE, Corby N, Coville GJ, Davies J, Deadman R, Dunn M, Earthrowl M, Ellington AG, Errington H, Frankish A, Frankland J, French L, Garner P, Garnett J, Gay L, Ghori MRJ, Gibson R, Gilby LM, Gillett W, Glithero RJ, Grafham DV, Griffiths C, Griffiths-Jones S, Grocock R, Hammond S, Harrison ESI, Hart E, Haugen E, Heath PD, Holmes S, Holt K, Howden PJ, Hunt AR, Hunt SE, Hunter G, Isherwood J, James R, Johnson C, Johnson D, Joy A, Kay M, Kershaw JK, Kibukawa M, Kimberley AM, King A, Knights AJ, Lad H, Laird G, Lawlor S, Leongamornlert DA, Lloyd DM, Loveland J, Lovell J, Lush MJ, Lyne R, Martin S, Mashreghi-Mohammadi M, Matthews L, Matthews NSW, McLaren S, Milne S, Mistry S, M oore MJF, Nickerson T, O'Dell CN, Oliver K, Palmeiri A, Palmer SA, Parker A, Patel D, Pearce AV, Peck AI, Pelan S, Phelps K, Phillimore BJ, Plumb R, Rajan J, Raymond C, Rouse G, Saenphimmachak C, Sehra HK, Sheridan E, Shownkeen R, Sims S, Skuce CD, Smith M, Steward C, Subramanian S, Sycamore N, Tracey A, Tromans A, Van Helmond Z, Wall M, Wallis JM, White S, Whitehead SL, Wilkinson JE, Willey DL, Williams H, Wilming L, Wray PW, Wu Z, Coulson A, Vaudin M, Sulston JE, Durbin R, Hubbard T, Wooster R, Dunham I, Carter NP, McVean G, Ross MT, Harrow J, Olson MV, Beck S, Rogers J, Bentley DR</ContributorList>
-		<Year>2006</Year>
-		<Month>5</Month>
-		<Day>18</Day>
-		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/j.gde.2006.10.003</id>
@@ -13901,23 +13748,6 @@
 		<Year>2013</Year>
 		<Month>12</Month>
 		<Day>4</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1093/nar/gku1057</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>ArrayExpress update—simplifying data submissions</Title>
-		<DOI>10.1093/nar/gku1057</DOI>
-		<JournalName>Nucleic Acids Research</JournalName>
-		<JournalVolume>43</JournalVolume>
-		<JournalPages>D1113-D1116</JournalPages>
-		<ContributorIds>kon24kop</ContributorIds>
-		<ContributorList>Kolesnikov N, Hastings E, Keays M, Melnichuk O, Tang YA, Williams E, Dylag M, Kurbatova N, Brandizi M, Burdett T, Megy K, Pilicheva E, Rustici G, Tikhonov A, Parkinson H, Petryszak R, Sarkans U, Brazma A</ContributorList>
-		<Year>2014</Year>
-		<Month>10</Month>
-		<Day>31</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -17104,6 +16934,40 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.18176/JIACI.1008</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Fecal IgE Analyses Reveal a Role for Stratifying Peanut-Allergic Patients</Title>
+		<DOI>10.18176/JIACI.1008</DOI>
+		<JournalName>Journal of Investigational Allergology and Clinical Immunology</JournalName>
+		<JournalVolume>35</JournalVolume>
+		<JournalPages>276-287</JournalPages>
+		<ContributorIds>kar23heg</ContributorIds>
+		<ContributorList>Czolk R, Codreanu-Morel F, de Nies L, Busi S, Halder R, Hunewald O, Boehm T, Hefeng F, De Beaufort C, Wilmes P, Ollert M, Kuehn A</ContributorList>
+		<Year>2025</Year>
+		<Month>7</Month>
+		<Day>22</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1038/S41586-024-08313-Z</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Diversity and biogeography of the bacterial microbiome in glacier-fed streams</Title>
+		<DOI>10.1038/S41586-024-08313-Z</DOI>
+		<JournalName>Nature</JournalName>
+		<JournalVolume>637</JournalVolume>
+		<JournalPages>622-630</JournalPages>
+		<ContributorIds>kar23heg</ContributorIds>
+		<ContributorList>Ezzat L, Peter H, Bourquin M, Busi SB, Michoud G, Fodelianakis S, Kohler TJ, Lamy T, Geers A, Pramateftaki P, Baier F, Marasco R, Daffonchio D, Deluigi N, Wilmes P, Styllas M, Schön M, Tolosano M, De Staercke V, Battin TJ</ContributorList>
+		<Year>2025</Year>
+		<Month>1</Month>
+		<Day>1</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1128/MSYSTEMS.01137-24</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -17458,23 +17322,6 @@
 		<Year>2023</Year>
 		<Month>10</Month>
 		<Day>23</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1371/journal.pgen.1011688</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Reversible excision of the wzy locus in Salmonella Typhimurium may aid recovery following phage predation</Title>
-		<DOI>10.1371/journal.pgen.1011688</DOI>
-		<JournalName>PLOS Genetics</JournalName>
-		<JournalVolume>21</JournalVolume>
-		<JournalPages>e1011688</JournalPages>
-		<ContributorIds>bawnm</ContributorIds>
-		<ContributorList>Charity OJ, Thilliez G, Al-Khanaq H, Acton L, Kolenda R, Bawn M, Petrovska L, Kingsley RA</ContributorList>
-		<Year>2025</Year>
-		<Month>5</Month>
-		<Day>2</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -20711,74 +20558,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1101/2025.01.18.633750</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>Decoding cellular transcriptional regulatory networks governing wheat inflorescence development</Title>
-		<DOI>10.1101/2025.01.18.633750</DOI>
-		<JournalName>bioRxiv</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>abinnie, macaulai</ContributorIds>
-		<ContributorList>Liu X, Lin X, Kang J, Long KA, Yue J, Chen C, Wang D, Lister A, Macaulay IC, Liu X, Uauy C, Xiao J</ContributorList>
-		<Year>2025</Year>
-		<Month>1</Month>
-		<Day>22</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/s41592-024-02430-3</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Building pangenome graphs</Title>
-		<DOI>10.1038/s41592-024-02430-3</DOI>
-		<JournalName>Nature Methods</JournalName>
-		<JournalVolume>21</JournalVolume>
-		<JournalPages>2008-2012</JournalPages>
-		<ContributorIds>rusholmr</ContributorIds>
-		<ContributorList>Garrison E, Guarracino A, Heumos S, Villani F, Bao Z, Tattini L, Hagmann J, Vorbrugg S, Marco-Sola S, Kubica C, Ashbrook DG, Thorell K, Rusholme-Pilcher RL, Liti G, Rudbeck E, Golicz AA, Nahnsen S, Yang Z, Mwaniki MN, Nobrega FL, Wu Y, Chen H, de Ligt J, Sudmant PH, Huang S, Weigel D, Soranzo N, Colonna V, Williams RW, Prins P</ContributorList>
-		<Year>2024</Year>
-		<Month>10</Month>
-		<Day>21</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1101/2025.01.14.632908</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>Decoding MASLD Progression: A Molecular Trajectory-Based Framework for Modelling Disease Dynamics</Title>
-		<DOI>10.1101/2025.01.14.632908</DOI>
-		<JournalName>bioRxiv</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>taz23zir</ContributorIds>
-		<ContributorList>Kamzolas I, Koutsandreas T, Barker CG, Vathrakokoili Pournara A, Weston H, Fujiwara N, Hoshida Y, Anstee QM, Vacca M, Papatheodorou I, Vidal-Puig A, Petsalaki E</ContributorList>
-		<Year>2025</Year>
-		<Month>1</Month>
-		<Day>18</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1016/j.xpro.2024.103570</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Protocol for predicting host-microbe interactions and their downstream effect on host cells using MicrobioLink</Title>
-		<DOI>10.1016/j.xpro.2024.103570</DOI>
-		<JournalName>STAR Protocols</JournalName>
-		<JournalVolume>6</JournalVolume>
-		<JournalPages>103570</JournalPages>
-		<ContributorIds />
-		<ContributorList>Gul L, Elias AJ, Tambaku T, Olbei M, Watters E, Bohar B, Modos D, Madgwick M, Korcsmaros T</ContributorList>
-		<Year>2025</Year>
-		<Month>3</Month>
-		<Day />
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1093/evolut/qpaf005</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -22654,23 +22433,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.21203/rs.2.14301/v1</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>Analysis of structural variants in four African Cichlids highlights an association with developmental and immune related genes</Title>
-		<DOI>10.21203/rs.2.14301/v1</DOI>
-		<JournalName>Research Square</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>mana, mehtat, haertyw</ContributorIds>
-		<ContributorList>Dolfin LP, Man A, Mehta T, Haerty W, Palma FD</ContributorList>
-		<Year>2019</Year>
-		<Month>9</Month>
-		<Day>11</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.21203/rs.2.14301/v2</id>
 		<Organisation>EI</Organisation>
 		<Category>PrePrint</Category>
@@ -23213,57 +22975,6 @@
 		<Month>6</Month>
 		<Day>3</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.12688/wellcomeopenres.18499.2</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>COPO - Managing sample metadata for biodiversity: considerations from the Darwin Tree of Life project</Title>
-		<DOI>10.12688/wellcomeopenres.18499.2</DOI>
-		<JournalName>Wellcome Open Research</JournalName>
-		<JournalVolume>7</JournalVolume>
-		<JournalPages>279</JournalPages>
-		<ContributorIds>fshaw, mctaggar, providen</ContributorIds>
-		<ContributorList>Shaw F, Minotto A, McTaggart S, Providence A, Harrison P, Paupério J, Rajan J, Burgin J, Cochrane G, Kilias E, Lawniczak MK, Davey R</ContributorList>
-		<Year>2023</Year>
-		<Month>7</Month>
-		<Day>31</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1038/s41437-023-00641-6</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Genetic architecture of dispersal behaviour in the post-harvest pest and model organism Tribolium castaneum</Title>
-		<DOI>10.1038/s41437-023-00641-6</DOI>
-		<JournalName>Heredity</JournalName>
-		<JournalVolume>131</JournalVolume>
-		<JournalPages>253-262</JournalPages>
-		<ContributorIds>mcmullam</ContributorIds>
-		<ContributorList>Pointer MD, Spurgin LG, Gage MJG, McMullan M, Richardson DS</ContributorList>
-		<Year>2023</Year>
-		<Month>7</Month>
-		<Day>29</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.17504/protocols.io.bd3ri8m6</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>Protocols for &amp;#34;Sequencing smart: De novo sequencing and assembly approaches for a non-model mammal&amp;#34; v1</Title>
-		<DOI>10.17504/protocols.io.bd3ri8m6</DOI>
-		<JournalName>protocols.io</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>abinnie, macaulai, haertyw, ethering</ContributorIds>
-		<ContributorList>J Etherington G, Heavens D, Baker D, Lister A, McNelly R, Garcia G, Clavijo B, Macaulay I, Haerty W, Di Palma F</ContributorList>
-		<Year>2020</Year>
-		<Month>3</Month>
-		<Day>23</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.17504/protocols.io.bd3ui8nw</id>
@@ -23961,23 +23672,6 @@
 		<Year>2022</Year>
 		<Month>3</Month>
 		<Day>25</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.3390/curroncol30010013</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Combining Molecular Subtypes with Multivariable Clinical Models Has the Potential to Improve Prediction of Treatment Outcomes in Prostate Cancer at Diagnosis</Title>
-		<DOI>10.3390/curroncol30010013</DOI>
-		<JournalName>Current Oncology</JournalName>
-		<JournalVolume>30</JournalVolume>
-		<JournalPages>157-170</JournalPages>
-		<ContributorIds>brewerd</ContributorIds>
-		<ContributorList>Wardale L, Cardenas R, Gnanapragasam VJ, Cooper CS, Clark J, Brewer DS</ContributorList>
-		<Year>2022</Year>
-		<Month>12</Month>
-		<Day>22</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -27186,40 +26880,6 @@
 		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.3389/fpls.2020.614933</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Editorial: Proceedings of ICPSBBB 2018 - 2nd International Conference on Plant Synthetic Biology, Bioengineering and Biotechnology</Title>
-		<DOI>10.3389/fpls.2020.614933</DOI>
-		<JournalName>Frontiers in Plant Science</JournalName>
-		<JournalVolume>11</JournalVolume>
-		<JournalPages />
-		<ContributorIds />
-		<ContributorList>Scheller HV, Patron N, Jensen PE</ContributorList>
-		<Year>2020</Year>
-		<Month>11</Month>
-		<Day>2</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1111/pbi.13460</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>The wheat Sr22, Sr33, Sr35 and Sr45 genes confer resistance against stem rust in barley</Title>
-		<DOI>10.1111/pbi.13460</DOI>
-		<JournalName>Plant Biotechnology Journal</JournalName>
-		<JournalVolume>19</JournalVolume>
-		<JournalPages>273-284</JournalPages>
-		<ContributorIds />
-		<ContributorList>Hatta MAM, Arora S, Ghosh S, Matny O, Smedley MA, Yu G, Chakraborty S, Bhatt D, Xia X, Steuernagel B, Richardson T, Mago R, Lagudah ES, Patron NJ, Ayliffe M, Rouse MN, Harwood WA, Periyannan S, Steffenson BJ, Wulff BB</ContributorList>
-		<Year>2020</Year>
-		<Month>9</Month>
-		<Day>6</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1038/s41467-020-17157-w</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -28341,6 +28001,23 @@
 		<Year>2019</Year>
 		<Month>11</Month>
 		<Day>9</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1101/575845</id>
+		<Organisation>EI</Organisation>
+		<Category>PrePrint</Category>
+		<CategoryID>124</CategoryID>
+		<Title>Regulatory network analysis of Paneth cell and goblet cell enriched gut organoids using transcriptomics approaches</Title>
+		<DOI>10.1101/575845</DOI>
+		<JournalName>bioRxiv</JournalName>
+		<JournalVolume />
+		<JournalPages />
+		<ContributorIds>haertyw</ContributorIds>
+		<ContributorList>Treveil A, Sudhakar P, Matthews ZJ, Wrzesinski T, Jones EJ, Brooks J, Olbei M, Hautefort I, Hall LJ, Carding SR, Mayer U, Powell PP, Wileman T, Di Palma F, Haerty W, Korcsmáros T</ContributorList>
+		<Year>2019</Year>
+		<Month>3</Month>
+		<Day>13</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -32692,23 +32369,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1186/1471-2229-10-62</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>A rich TILLING resource for studying gene function in Brassica rapa</Title>
-		<DOI>10.1186/1471-2229-10-62</DOI>
-		<JournalName>BMC Plant Biology</JournalName>
-		<JournalVolume>10</JournalVolume>
-		<JournalPages />
-		<ContributorIds>dbaker, girint, ostergal, pereza, stephenp</ContributorIds>
-		<ContributorList>Stephenson P, Baker D, Girin T, Perez A, Amoah S, King GJ, Østergaard L</ContributorList>
-		<Year>2010</Year>
-		<Month>4</Month>
-		<Day>9</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1371/journal.pntd.0000716</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -32792,23 +32452,6 @@
 		<Month>10</Month>
 		<Day>12</Day>
 		<OpenAccess>Bronze Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1371/journal.pntd.0000880</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>A Comprehensive Genetic Analysis of Candidate Genes Regulating Response to Trypanosoma congolense Infection in Mice</Title>
-		<DOI>10.1371/journal.pntd.0000880</DOI>
-		<JournalName>PLoS Neglected Tropical Diseases</JournalName>
-		<JournalVolume>4</JournalVolume>
-		<JournalPages>e880</JournalPages>
-		<ContributorIds>halln</ContributorIds>
-		<ContributorList>Goodhead I, Archibald A, Amwayi P, Brass A, Gibson J, Hall N, Hughes MA, Limo M, Iraqi F, Kemp SJ, Noyes HA</ContributorList>
-		<Year>2010</Year>
-		<Month>11</Month>
-		<Day>9</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1128/JB.00710-10</id>
@@ -34294,57 +33937,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1038/ismej.2013.9</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Pseudomonas fluorescens NZI7 repels grazing by C. elegans , a natural predator</Title>
-		<DOI>10.1038/ismej.2013.9</DOI>
-		<JournalName>The ISME Journal</JournalName>
-		<JournalVolume>7</JournalVolume>
-		<JournalPages>1126-1138</JournalPages>
-		<ContributorIds />
-		<ContributorList>Burlinson P, Studholme D, Cambray-Young J, Heavens D, Rathjen J, Hodgkin J, Preston GM</ContributorList>
-		<Year>2013</Year>
-		<Month>2</Month>
-		<Day>21</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1186/gb-2013-14-7-r77</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>The genome and transcriptome of the enteric parasite Entamoeba invadens, a model for encystation</Title>
-		<DOI>10.1186/gb-2013-14-7-r77</DOI>
-		<JournalName>Genome Biology</JournalName>
-		<JournalVolume>14</JournalVolume>
-		<JournalPages />
-		<ContributorIds>halln</ContributorIds>
-		<ContributorList>Ehrenkaufer GM, Weedall GD, Williams D, Lorenzi HA, Caler E, Hall N, Singh U</ContributorList>
-		<Year>2013</Year>
-		<Month>7</Month>
-		<Day>26</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1371/journal.pone.0069283</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>A Single Argonaute Gene Participates in Exogenous and Endogenous RNAi and Controls Cellular Functions in the Basal Fungus Mucor circinelloides</Title>
-		<DOI>10.1371/journal.pone.0069283</DOI>
-		<JournalName>PLoS ONE</JournalName>
-		<JournalVolume>8</JournalVolume>
-		<JournalPages>e69283</JournalPages>
-		<ContributorIds>smoxon</ContributorIds>
-		<ContributorList>Cervantes M, Vila A, Nicolás FE, Moxon S, de Haro JP, Dalmay T, Torres-Martínez S, Ruiz-Vázquez RM</ContributorList>
-		<Year>2013</Year>
-		<Month>7</Month>
-		<Day>23</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1038/ismej.2013.119</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -35316,40 +34908,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1186/1471-2164-15-901</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Metatranscriptomes from diverse microbial communities: assessment of data reduction techniques for rigorous annotation</Title>
-		<DOI>10.1186/1471-2164-15-901</DOI>
-		<JournalName>BMC Genomics</JournalName>
-		<JournalVolume>15</JournalVolume>
-		<JournalPages>901</JournalPages>
-		<ContributorIds>smoxon</ContributorIds>
-		<ContributorList>Toseland A, Moxon S, Mock T, Moulton V</ContributorList>
-		<Year>2014</Year>
-		<Month />
-		<Day />
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1128/AEM.02867-14</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Microarray-Based Detection of Salmonella enterica Serovar Enteritidis Genes Involved in Chicken Reproductive Tract Colonization</Title>
-		<DOI>10.1128/AEM.02867-14</DOI>
-		<JournalName>Applied and Environmental Microbiology</JournalName>
-		<JournalVolume>80</JournalVolume>
-		<JournalPages>7710-7716</JournalPages>
-		<ContributorIds>nshearer, appiac, thompsoa</ContributorIds>
-		<ContributorList>Raspoet R, Appia-Ayme C, Shearer N, Martel A, Pasmans F, Haesebrouck F, Ducatelle R, Thompson A, Van Immerseel F</ContributorList>
-		<Year>2014</Year>
-		<Month>12</Month>
-		<Day>15</Day>
-		<OpenAccess>Bronze Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1111/mec.12929</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -35739,23 +35297,6 @@
 		<Month>2</Month>
 		<Day />
 		<OpenAccess>No Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1186/s13059-015-0606-4</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>A haplotype map of allohexaploid wheat reveals distinct patterns of selection on homoeologous genomes</Title>
-		<DOI>10.1186/s13059-015-0606-4</DOI>
-		<JournalName>Genome Biology</JournalName>
-		<JournalVolume>16</JournalVolume>
-		<JournalPages />
-		<ContributorIds>halln, halla</ContributorIds>
-		<ContributorList>Jordan KW, Wang S, Lun Y, Gardiner L, MacLachlan R, Hucl P, Wiebe K, Wong D, Forrest KL, IWGS Consortium, Sharpe AG, Sidebottom CH, Hall N, Toomajian C, Close T, Dubcovsky J, Akhunova A, Talbert L, Bansal UK, Bariana HS, Hayden MJ, Pozniak C, Jeddeloh JA, Hall A, Akhunov E</ContributorList>
-		<Year>2015</Year>
-		<Month>2</Month>
-		<Day>26</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/j.semcancer.2013.12.004</id>
@@ -38667,23 +38208,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1128/genomeA.00669-17</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Novel RNA Virus Genome Discovered in Ghost Ants ( Tapinoma melanocephalum ) from Hawaii</Title>
-		<DOI>10.1128/genomeA.00669-17</DOI>
-		<JournalName>Genome Announcements</JournalName>
-		<JournalVolume>5</JournalVolume>
-		<JournalPages />
-		<ContributorIds>pachori</ContributorIds>
-		<ContributorList>Brettell LE, Mordecai GJ, Pachori P, Martin SJ</ContributorList>
-		<Year>2017</Year>
-		<Month>7</Month>
-		<Day>27</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.2144/000114565</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -39294,23 +38818,6 @@
 		<Month>12</Month>
 		<Day />
 		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1093/femsle/fnx277</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Transcriptional and environmental control of bacterial denitrification and N2O emissions</Title>
-		<DOI>10.1093/femsle/fnx277</DOI>
-		<JournalName>FEMS Microbiology Letters</JournalName>
-		<JournalVolume>365</JournalVolume>
-		<JournalPages />
-		<ContributorIds>alston</ContributorIds>
-		<ContributorList>Gaimster H, Alston M, Richardson DJ, Gates AJ, Rowley G</ContributorList>
-		<Year>2017</Year>
-		<Month>12</Month>
-		<Day>20</Day>
-		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1186/s13007-017-0266-3</id>
@@ -41884,23 +41391,6 @@
 		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1101/2020.03.24.006411</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>Chromosome-scale genome assemblies of aphids reveal extensively rearranged autosomes and long-term conservation of the X chromosome</Title>
-		<DOI>10.1101/2020.03.24.006411</DOI>
-		<JournalName>bioRxiv</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>swarbred, hogenhos, mugford, rwouters, tmathers</ContributorIds>
-		<ContributorList>Mathers TC, Wouters RHM, Mugford ST, Swarbreck D, Van Oosterhout C, Hogenhout SA</ContributorList>
-		<Year>2020</Year>
-		<Month>3</Month>
-		<Day>25</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1534/g3.120.401119</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -42258,40 +41748,6 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
-		<id>10.1093/gigascience/giaa070</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Reduced chromatin accessibility underlies gene expression differences in homologous chromosome arms of diploid Aegilops tauschii and hexaploid wheat</Title>
-		<DOI>10.1093/gigascience/giaa070</DOI>
-		<JournalName>GigaScience</JournalName>
-		<JournalVolume>9</JournalVolume>
-		<JournalPages />
-		<ContributorIds>halla, bevan, gardinel, luf, mckenzie</ContributorIds>
-		<ContributorList>Lu F, McKenzie N, Gardiner L, Luo M, Hall A, Bevan MW</ContributorList>
-		<Year>2020</Year>
-		<Month>6</Month>
-		<Day>1</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1136/gutjnl-2019-319045</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>Towards standardisation of naming novel prokaryotic taxa in the age of high-throughput microbiology</Title>
-		<DOI>10.1136/gutjnl-2019-319045</DOI>
-		<JournalName>Gut</JournalName>
-		<JournalVolume>69</JournalVolume>
-		<JournalPages>1358.1-1359</JournalPages>
-		<ContributorIds>hildebrf, hildebra, pallenm</ContributorIds>
-		<ContributorList>Hildebrand F, Pallen MJ, Bork P</ContributorList>
-		<Year>2019</Year>
-		<Month>6</Month>
-		<Day>15</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
 		<id>10.1186/s12862-020-01629-0</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -42562,40 +42018,6 @@
 		<Month>8</Month>
 		<Day>25</Day>
 		<OpenAccess>Green Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1101/2020.06.06.137570</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>A single-cell RNA-seq Training and Analysis Suite using the Galaxy Framework</Title>
-		<DOI>10.1101/2020.06.06.137570</DOI>
-		<JournalName>bioRxiv</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>ethering, soranzon, taz23zir</ContributorIds>
-		<ContributorList>Tekman M, Batut B, Ostrovsky A, Antoniewski C, Clements D, Ramirez F, Etherington GJ, Hotz H, Scholtalbers J, Manning JR, Bellenger L, Doyle MA, Heydarian M, Huang N, Soranzo N, Moreno P, Mautner S, Papatheodorou I, Nekrutenko A, Taylor J, Blankenberg D, Backofen R, Grüning B</ContributorList>
-		<Year>2020</Year>
-		<Month>6</Month>
-		<Day>8</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.21203/rs.3.rs-56027/v1</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>A Genomic Blueprint of the Chicken Gut Microbiome</Title>
-		<DOI>10.21203/rs.3.rs-56027/v1</DOI>
-		<JournalName>Research Square</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>gharbik, halln, hildebrf, adriaens, alikhan, antoniou, dbaker, efoster, gilroy, hildebra, pallenm, ravia</ContributorIds>
-		<ContributorList>Gilroy R, Ravi A, Getino M, Pursley I, Horton D, Alikhan N, Baker D, Gharbi K, Hall N, Watson M, Adriaenssens EM, Foster-Nyarko E, Jarju S, Secka A, Antonio M, Oren A, Chaudhuri R, Hildebrand F, Pallen M</ContributorList>
-		<Year>2020</Year>
-		<Month>8</Month>
-		<Day>17</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/ecco-jcc/jjaa257</id>
@@ -45474,23 +44896,6 @@
 		<Year>2022</Year>
 		<Month>10</Month>
 		<Day>19</Day>
-		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1101/2022.10.03.510608</id>
-		<Organisation>EI</Organisation>
-		<Category>PrePrint</Category>
-		<CategoryID>124</CategoryID>
-		<Title>Design, Construction, and Functional Characterization of a tRNA Neochromosome in Yeast</Title>
-		<DOI>10.1101/2022.10.03.510608</DOI>
-		<JournalName>bioRxiv</JournalName>
-		<JournalVolume />
-		<JournalPages />
-		<ContributorIds>nieduszc</ContributorIds>
-		<ContributorList>Schindler D, Walker RS, Jiang S, Brooks AN, Wang Y, Müller CA, Cockram C, Luo Y, García A, Schraivogel D, Mozziconacci J, Blount BA, Cai J, Ogunlana L, Liu W, Jönsson K, Abramczyk D, Garcia-Ruiz E, Turowski TW, Swidah R, Ellis T, Antequera F, Shen Y, Nieduszynski CA, Koszul R, Dai J, Steinmetz LM, Boeke JD, Cai Y</ContributorList>
-		<Year>2022</Year>
-		<Month>10</Month>
-		<Day>3</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
