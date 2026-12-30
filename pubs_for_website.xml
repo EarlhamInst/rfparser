@@ -2183,6 +2183,57 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1016/j.ultsonch.2016.03.010</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Low-strength ultrasonication positively affects methanogenic granules toward higher AD performance: Implications from microbial community shift</Title>
+		<DOI>10.1016/j.ultsonch.2016.03.010</DOI>
+		<JournalName>Ultrasonics Sonochemistry</JournalName>
+		<JournalVolume>32</JournalVolume>
+		<JournalPages>198-203</JournalPages>
+		<ContributorIds>quince</ContributorIds>
+		<ContributorList>Cho S, Kim D, Quince C, Im W, Oh S, Shin SG</ContributorList>
+		<Year>2016</Year>
+		<Month>9</Month>
+		<Day />
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1038/ismej.2016.45</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Challenges in microbial ecology: building predictive understanding of community function and dynamics</Title>
+		<DOI>10.1038/ismej.2016.45</DOI>
+		<JournalName>The ISME Journal</JournalName>
+		<JournalVolume>10</JournalVolume>
+		<JournalPages>2557-2568</JournalPages>
+		<ContributorIds>quince</ContributorIds>
+		<ContributorList>Widder S, Allen RJ, Pfeiffer T, Curtis TP, Wiuf C, Sloan WT, Cordero OX, Brown SP, Momeni B, Shou W, Kettle H, Flint HJ, Haas AF, Laroche B, Kreft J, Rainey PB, Freilich S, Schuster S, Milferstedt K, van der Meer JR, Groβkopf T, Huisman J, Free A, Picioreanu C, Quince C, Klapper I, Labarthe S, Smets BF, Wang H, Isaac Newton Institute Fellows, Soyer OS</ContributorList>
+		<Year>2016</Year>
+		<Month>3</Month>
+		<Day>29</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1021/acs.est.5b05027</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Bioaugmentation Mitigates the Impact of Estrogen on Coliform-Grazing Protozoa in Slow Sand Filters</Title>
+		<DOI>10.1021/acs.est.5b05027</DOI>
+		<JournalName>Environmental Science &amp;amp; Technology</JournalName>
+		<JournalVolume>50</JournalVolume>
+		<JournalPages>3101-3110</JournalPages>
+		<ContributorIds>quince</ContributorIds>
+		<ContributorList>Haig S, Gauchotte-Lindsay C, Collins G, Quince C</ContributorList>
+		<Year>2016</Year>
+		<Month>2</Month>
+		<Day>19</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1186/s13104-016-2171-7</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -6282,6 +6333,23 @@
 		<Year>2021</Year>
 		<Month>11</Month>
 		<Day>25</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.3389/fsysb.2022.822606</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Model Integration in Computational Biology: The Role of Reproducibility, Credibility and Utility</Title>
+		<DOI>10.3389/fsysb.2022.822606</DOI>
+		<JournalName>Frontiers in Systems Biology</JournalName>
+		<JournalVolume>2</JournalVolume>
+		<JournalPages />
+		<ContributorIds>cag26fel</ContributorIds>
+		<ContributorList>Karr J, Malik-Sheriff RS, Osborne J, Gonzalez-Parra G, Forgoston E, Bowness R, Liu Y, Thompson R, Garira W, Barhak J, Rice J, Torres M, Dobrovolny HM, Tang T, Waites W, Glazier JA, Faeder JR, Kulesza A</ContributorList>
+		<Year>2022</Year>
+		<Month>3</Month>
+		<Day>7</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -18365,6 +18433,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1101/2025.11.25.25340785</id>
+		<Organisation>EI</Organisation>
+		<Category>PrePrint</Category>
+		<CategoryID>124</CategoryID>
+		<Title>Dietary Modulation of The Human Small Intestine Metabolome and Microbiome</Title>
+		<DOI>10.1101/2025.11.25.25340785</DOI>
+		<JournalName>medRxiv</JournalName>
+		<JournalVolume />
+		<JournalPages />
+		<ContributorIds>kam24goz, zaf26paf, hildebrf</ContributorIds>
+		<ContributorList>Fernandes N, Cai M, Warren FJ, Duncan A, Harris H, Serrano Contreras JI, Sidorczuk K, Bernal A, Castillo A, Petropoulou K, Blunt D, Perez-Moral N, Garcia-Perez I, Edwards C, Hildebrand F, Holmes E, Wist J, Frost G</ContributorList>
+		<Year>2025</Year>
+		<Month>11</Month>
+		<Day>27</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1101/2025.10.16.25338140</id>
 		<Organisation>EI</Organisation>
 		<Category>PrePrint</Category>
@@ -20252,6 +20337,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1038/s41597-024-03868-y</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>A chromosome-scale reference genome of grasspea (Lathyrus sativus)</Title>
+		<DOI>10.1038/s41597-024-03868-y</DOI>
+		<JournalName>Scientific Data</JournalName>
+		<JournalVolume>11</JournalVolume>
+		<JournalPages />
+		<ContributorIds />
+		<ContributorList>Vigouroux M, Novák P, Oliveira LC, Santos C, Cheema J, Wouters RHM, Paajanen P, Vickers M, Koblížková A, Vaz Patto MC, Macas J, Steuernagel B, Martin C, Emmrich PMF</ContributorList>
+		<Year>2024</Year>
+		<Month>9</Month>
+		<Day>27</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.4142/jvs.23286</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -20811,6 +20913,23 @@
 		<Month>11</Month>
 		<Day>29</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1016/j.cbd.2024.101339</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Single-cell RNA sequencing offers opportunities to explore the depth of physiology, adaptation, and biochemistry in non-model organisms exposed to pollution</Title>
+		<DOI>10.1016/j.cbd.2024.101339</DOI>
+		<JournalName>Comparative Biochemistry and Physiology Part D: Genomics and Proteomics</JournalName>
+		<JournalVolume>52</JournalVolume>
+		<JournalPages>101339</JournalPages>
+		<ContributorIds>taz23zir</ContributorIds>
+		<ContributorList>Collí-Dulá RC, Papatheodorou I</ContributorList>
+		<Year>2024</Year>
+		<Month>12</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1101/2024.12.23.629682</id>
@@ -21933,6 +22052,40 @@
 		<Month>4</Month>
 		<Day>17</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1038/s41591-023-02372-x</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Antigen-driven colonic inflammation is associated with development of dysplasia in primary sclerosing cholangitis</Title>
+		<DOI>10.1038/s41591-023-02372-x</DOI>
+		<JournalName>Nature Medicine</JournalName>
+		<JournalVolume>29</JournalVolume>
+		<JournalPages>1520-1529</JournalPages>
+		<ContributorIds>quince</ContributorIds>
+		<ContributorList>Shaw DG, Aguirre-Gamboa R, Vieira MC, Gona S, DiNardi N, Wang A, Dumaine A, Gelderloos-Arends J, Earley ZM, Meckel KR, Ciszewski C, Castillo A, Monroe K, Torres J, Shah SC, Colombel J, Itzkowitz S, Newberry R, Cohen RD, Rubin DT, Quince C, Cobey S, Jonkers IH, Weber CR, Pekow J, Wilson PC, Barreiro LB, Jabri B</ContributorList>
+		<Year>2023</Year>
+		<Month>6</Month>
+		<Day />
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1093/ecco-jcc/jjad031</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Transient Suppression of Bacterial Populations Associated with Gut Health is Critical in Success of Exclusive Enteral Nutrition for Children with Crohn’s Disease</Title>
+		<DOI>10.1093/ecco-jcc/jjad031</DOI>
+		<JournalName>Journal of Crohn's and Colitis</JournalName>
+		<JournalVolume>17</JournalVolume>
+		<JournalPages>1103-1113</JournalPages>
+		<ContributorIds>quince</ContributorIds>
+		<ContributorList>Runde J, Veseli I, Fogarty EC, Watson AR, Clayssen Q, Yosef M, Shaiber A, Verma R, Quince C, Gerasimidis K, Rubin DT, Eren AM</ContributorList>
+		<Year>2023</Year>
+		<Month>3</Month>
+		<Day>19</Day>
+		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1093/femsec/fiad154</id>
@@ -31311,6 +31464,41 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1038/ncomms13031</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Mutually exclusive sense–antisense transcription at FLC facilitates environmentally induced gene repression</Title>
+		<DOI>10.1038/ncomms13031</DOI>
+		<JournalName>Nature Communications</JournalName>
+		<JournalVolume>7</JournalVolume>
+		<JournalPages />
+		<ContributorIds />
+		<ContributorList>Rosa S, Duncan S, Dean C</ContributorList>
+		<Year>2016</Year>
+		<Month>10</Month>
+		<Day>7</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1016/b978-0-12-394807-6.00132-5</id>
+		<Organisation>EI</Organisation>
+		<Category>Book chapter</Category>
+		<CategoryID>2</CategoryID>
+		<Title>Synthetic Biology and Gene Cloning</Title>
+		<DOI>10.1016/b978-0-12-394807-6.00132-5</DOI>
+		<JournalName />
+		<BookTitle>Encyclopedia of Applied Plant Sciences</BookTitle>
+		<JournalVolume />
+		<JournalPages>112-117</JournalPages>
+		<ContributorIds />
+		<ContributorList>Patron N</ContributorList>
+		<Year>2017</Year>
+		<Month />
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.12688/f1000research.10420.1</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -34992,6 +35180,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1016/j.pbi.2014.02.004</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>DNA assembly for plant biology: techniques and tools</Title>
+		<DOI>10.1016/j.pbi.2014.02.004</DOI>
+		<JournalName>Current Opinion in Plant Biology</JournalName>
+		<JournalVolume>19</JournalVolume>
+		<JournalPages>14-19</JournalPages>
+		<ContributorIds>patronn</ContributorIds>
+		<ContributorList>Patron NJ</ContributorList>
+		<Year>2014</Year>
+		<Month>6</Month>
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1016/j.biortech.2014.03.115</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -37337,6 +37542,40 @@
 		<Year>2016</Year>
 		<Month>5</Month>
 		<Day>2</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1534/genetics.116.190314</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>A Parthenogenesis Gene Candidate and Evidence for Segmental Allopolyploidy in Apomictic Brachiaria decumbens</Title>
+		<DOI>10.1534/genetics.116.190314</DOI>
+		<JournalName>Genetics</JournalName>
+		<JournalVolume>203</JournalVolume>
+		<JournalPages>1117-1132</JournalPages>
+		<ContributorIds>devegaj</ContributorIds>
+		<ContributorList>Worthington M, Heffelfinger C, Bernal D, Quintero C, Zapata YP, Perez JG, De Vega J, Miles J, Dellaporta S, Tohme J</ContributorList>
+		<Year>2016</Year>
+		<Month>7</Month>
+		<Day>1</Day>
+		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1186/s12864-016-2684-4</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>The host-pathogen interaction between wheat and yellow rust induces temporally coordinated waves of gene expression</Title>
+		<DOI>10.1186/s12864-016-2684-4</DOI>
+		<JournalName>BMC Genomics</JournalName>
+		<JournalVolume>17</JournalVolume>
+		<JournalPages />
+		<ContributorIds>buntingd, dobona, saunderd, uauyc</ContributorIds>
+		<ContributorList>Dobon A, Bunting DCE, Cabrera-Quio LE, Uauy C, Saunders DGO</ContributorList>
+		<Year>2016</Year>
+		<Month>5</Month>
+		<Day>20</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -44626,6 +44865,40 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1186/s13059-021-02582-x</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Nanopore adaptive sampling: a tool for enrichment of low abundance species in metagenomic samples</Title>
+		<DOI>10.1186/s13059-021-02582-x</DOI>
+		<JournalName>Genome Biology</JournalName>
+		<JournalVolume>23</JournalVolume>
+		<JournalPages />
+		<ContributorIds>lany, leggettr, heavensd, martins</ContributorIds>
+		<ContributorList>Martin S, Heavens D, Lan Y, Horsfield S, Clark MD, Leggett RM</ContributorList>
+		<Year>2022</Year>
+		<Month>1</Month>
+		<Day>24</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1002/jev2.12189</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Extracellular vesicles produced by the human commensal gut bacterium Bacteroides thetaiotaomicron affect host immune pathways in a cell‐type specific manner that are altered in inflammatory bowel disease</Title>
+		<DOI>10.1002/jev2.12189</DOI>
+		<JournalName>Journal of Extracellular Vesicles</JournalName>
+		<JournalVolume>11</JournalVolume>
+		<JournalPages />
+		<ContributorIds>jod23rof, boothc, cardings, korcsmat, lgul, madgwicm, modos, stentzr, sudhakap, thomas</ContributorIds>
+		<ContributorList>Gul L, Modos D, Fonseca S, Madgwick M, Thomas JP, Sudhakar P, Booth C, Stentz R, Carding SR, Korcsmaros T</ContributorList>
+		<Year>2022</Year>
+		<Month>1</Month>
+		<Day />
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.3389/fimmu.2022.829525</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -45422,6 +45695,23 @@
 		<Year>2022</Year>
 		<Month>12</Month>
 		<Day>15</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1080/15548627.2023.2247737</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>AutophagyNet: high-resolution data source for the analysis of autophagy and its regulation</Title>
+		<DOI>10.1080/15548627.2023.2247737</DOI>
+		<JournalName>Autophagy</JournalName>
+		<JournalVolume>20</JournalVolume>
+		<JournalPages>188-201</JournalPages>
+		<ContributorIds>boharb, csabail, demeter, korcsmat, lgul, madgwicm, poletti</ContributorIds>
+		<ContributorList>Csabai L, Bohár B, Türei D, Prabhu S, Földvári-Nagy L, Madgwick M, Fazekas D, Módos D, Ölbei M, Halka T, Poletti M, Kornilova P, Kadlecsik T, Demeter A, Szalay-Bekő M, Kapuy O, Lenti K, Vellai T, Gul L, Korcsmáros T</ContributorList>
+		<Year>2023</Year>
+		<Month>8</Month>
+		<Day>17</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
