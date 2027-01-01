@@ -563,6 +563,23 @@
 		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1107/S0108767305095413</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>CIF2CML - automatic processing of chemical crystallography in XML/CML</Title>
+		<DOI>10.1107/S0108767305095413</DOI>
+		<JournalName>Acta Crystallographica Section A Foundations of Crystallography</JournalName>
+		<JournalVolume>61</JournalVolume>
+		<JournalPages>c109-c109</JournalPages>
+		<ContributorIds>tyrrells</ContributorIds>
+		<ContributorList>Murray-Rust P, Tyrrell S</ContributorList>
+		<Year>2005</Year>
+		<Month>8</Month>
+		<Day>23</Day>
+		<OpenAccess>Bronze Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.7554/eLife.22964</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -3035,6 +3052,23 @@
 		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1101/188581</id>
+		<Organisation>EI</Organisation>
+		<Category>PrePrint</Category>
+		<CategoryID>124</CategoryID>
+		<Title>clusterSeq: methods for identifying co-expression in high-throughput sequencing data</Title>
+		<DOI>10.1101/188581</DOI>
+		<JournalName>bioRxiv</JournalName>
+		<JournalVolume />
+		<JournalPages />
+		<ContributorIds>taz23zir</ContributorIds>
+		<ContributorList>Hardcastle TJ, Papatheodorou I</ContributorList>
+		<Year>2017</Year>
+		<Month>9</Month>
+		<Day>13</Day>
+		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1093/nar/gkx1111</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -4684,6 +4718,24 @@
 		<Month>2</Month>
 		<Day>9</Day>
 		<OpenAccess>Green Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1007/978-3-319-24696-3_6</id>
+		<Organisation>EI</Organisation>
+		<Category>Book chapter</Category>
+		<CategoryID>2</CategoryID>
+		<Title>Global and Local Regulation of Replication Origin Activity</Title>
+		<DOI>10.1007/978-3-319-24696-3_6</DOI>
+		<JournalName />
+		<BookTitle>The Initiation of DNA Replication in Eukaryotes</BookTitle>
+		<JournalVolume />
+		<JournalPages>105-122</JournalPages>
+		<ContributorIds>nieduszc</ContributorIds>
+		<ContributorList>Nieduszynski CA</ContributorList>
+		<Year>2016</Year>
+		<Month />
+		<Day />
+		<OpenAccess>No Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1126/science.aaf4791</id>
@@ -22291,6 +22343,23 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.17138/tgft(11)11-21</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Nutritional and biomass evaluation of a Megathyrsus maximus collection in a dry tropical climate in Colombia</Title>
+		<DOI>10.17138/tgft(11)11-21</DOI>
+		<JournalName>Tropical Grasslands-Forrajes Tropicales</JournalName>
+		<JournalVolume>11</JournalVolume>
+		<JournalPages>11-21</JournalPages>
+		<ContributorIds />
+		<ContributorList>Carvajal-Tapia JI, Barahona-Rosales R, Castro-Montoya J, Arango J, Vivas-Quila NJ</ContributorList>
+		<Year>2023</Year>
+		<Month>1</Month>
+		<Day>31</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.17138/tgft(10)237-248</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -26947,6 +27016,23 @@
 		<OpenAccess>Bronze Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1017/gheg.2020.3</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>The Nigerian Bioinformatics and Genomics Network (NBGN): a collaborative platform to advance bioinformatics and genomics in Nigeria</Title>
+		<DOI>10.1017/gheg.2020.3</DOI>
+		<JournalName>Global Health, Epidemiology and Genomics</JournalName>
+		<JournalVolume>5</JournalVolume>
+		<JournalPages />
+		<ContributorIds />
+		<ContributorList>Fatumo S, Ebenezer TE, Ekenna C, Isewon I, Ahmad U, Adetunji C, Oladipo EK, Adebiyi M, Adebiyi E, Nashiru O, The Nigerian Bioinformatics and Genomics Network</ContributorList>
+		<Year>2020</Year>
+		<Month />
+		<Day />
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1093/bioinformatics/btaa502</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -27777,6 +27863,23 @@
 		<Year>2020</Year>
 		<Month>10</Month>
 		<Day>26</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1038/s41467-020-19132-x</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Gene duplication drives genome expansion in a major lineage of Thaumarchaeota</Title>
+		<DOI>10.1038/s41467-020-19132-x</DOI>
+		<JournalName>Nature Communications</JournalName>
+		<JournalVolume>11</JournalVolume>
+		<JournalPages />
+		<ContributorIds>raguidea, quince</ContributorIds>
+		<ContributorList>Sheridan PO, Raguideau S, Quince C, Holden J, Zhang L, Thames Consortium, Gaze WH, Holden J, Mead A, Raguideau S, Quince C, Singer AC, Wellington EMH, Zhang L, Williams TA, Gubry-Rangin C</ContributorList>
+		<Year>2020</Year>
+		<Month>10</Month>
+		<Day>30</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
@@ -30525,6 +30628,40 @@
 		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1071/fp13147</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Exploiting a fast neutron mutant genetic resource in Pisum sativum (pea) for functional genomics</Title>
+		<DOI>10.1071/fp13147</DOI>
+		<JournalName>Functional Plant Biology</JournalName>
+		<JournalVolume>40</JournalVolume>
+		<JournalPages>1261-1270</JournalPages>
+		<ContributorIds />
+		<ContributorList>Domoney C, Knox M, Moreau C, Ambrose M, Palmer S, Smith P, Christodoulou V, Isaac PG, Hegarty M, Blackmore T, Swain M, Ellis N</ContributorList>
+		<Year>2013</Year>
+		<Month>8</Month>
+		<Day>28</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1371/journal.pone.0072782</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Characterisation and Analysis of the Aegilops sharonensis Transcriptome, a Wild Relative of Wheat in the Sitopsis Section</Title>
+		<DOI>10.1371/journal.pone.0072782</DOI>
+		<JournalName>PLoS ONE</JournalName>
+		<JournalVolume>8</JournalVolume>
+		<JournalPages>e72782</JournalPages>
+		<ContributorIds />
+		<ContributorList>Bouyioukos C, Moscou MJ, Champouret N, Hernández-Pinzón I, Ward ER, Wulff BBH</ContributorList>
+		<Year>2013</Year>
+		<Month>8</Month>
+		<Day>8</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1017/s0031182013000930</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -31719,6 +31856,40 @@
 		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
+		<id>10.1534/g3.117.043679</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Genome-Wide Sequence and Expression Analysis of the NAC Transcription Factor Family in Polyploid Wheat</Title>
+		<DOI>10.1534/g3.117.043679</DOI>
+		<JournalName>G3 Genes|Genomes|Genetics</JournalName>
+		<JournalVolume>7</JournalVolume>
+		<JournalPages>3019-3029</JournalPages>
+		<ContributorIds />
+		<ContributorList>Borrill P, Harrington SA, Uauy C</ContributorList>
+		<Year>2017</Year>
+		<Month>9</Month>
+		<Day>1</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1146/annurev-genet-120116-024533</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Combining Traditional Mutagenesis with New High-Throughput Sequencing and Genome Editing to Reveal Hidden Variation in Polyploid Wheat</Title>
+		<DOI>10.1146/annurev-genet-120116-024533</DOI>
+		<JournalName>Annual Review of Genetics</JournalName>
+		<JournalVolume>51</JournalVolume>
+		<JournalPages>435-454</JournalPages>
+		<ContributorIds />
+		<ContributorList>Uauy C, Wulff BB, Dubcovsky J</ContributorList>
+		<Year>2017</Year>
+		<Month>11</Month>
+		<Day>27</Day>
+		<OpenAccess>Bronze Open Access</OpenAccess>
+	</publication>
+	<publication>
 		<id>10.1093/nar/gkw1104</id>
 		<Organisation>EI</Organisation>
 		<Category>Journal Article</Category>
@@ -32723,23 +32894,6 @@
 		<Month>11</Month>
 		<Day>9</Day>
 		<OpenAccess>Gold Open Access</OpenAccess>
-	</publication>
-	<publication>
-		<id>10.1128/JB.00710-10</id>
-		<Organisation>EI</Organisation>
-		<Category>Journal Article</Category>
-		<CategoryID>1</CategoryID>
-		<Title>A Commensal Gone Bad: Complete Genome Sequence of the Prototypical Enterotoxigenic Escherichia coli Strain H10407</Title>
-		<DOI>10.1128/JB.00710-10</DOI>
-		<JournalName>Journal of Bacteriology</JournalName>
-		<JournalVolume>192</JournalVolume>
-		<JournalPages>5822-5831</JournalPages>
-		<ContributorIds>crossman</ContributorIds>
-		<ContributorList>Crossman LC, Chaudhuri RR, Beatson SA, Wells TJ, Desvaux M, Cunningham AF, Petty NK, Mahon V, Brinkley C, Hobman JL, Savarino SJ, Turner SM, Pallen MJ, Penn CW, Parkhill J, Turner AK, Johnson TJ, Thomson NR, Smith SGJ, Henderson IR</ContributorList>
-		<Year>2010</Year>
-		<Month>11</Month>
-		<Day />
-		<OpenAccess>Green Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/j.cub.2010.11.037</id>
@@ -36811,6 +36965,40 @@
 		<Month>12</Month>
 		<Day />
 		<OpenAccess>No Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.3835/plantgenome2015.06.0038</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>transPLANT Resources for Triticeae Genomic Data</Title>
+		<DOI>10.3835/plantgenome2015.06.0038</DOI>
+		<JournalName>The Plant Genome</JournalName>
+		<JournalVolume>9</JournalVolume>
+		<JournalPages />
+		<ContributorIds>aylingm, aylings, caccamom, ramirezr, thankia</ContributorIds>
+		<ContributorList>Spannagl M, Alaux M, Lange M, Bolser DM, Bader KC, Letellier T, Kimmel E, Flores R, Pommier C, Kerhornou A, Walts B, Nussbaumer T, Grabmuller C, Chen J, Colmsee C, Beier S, Mascher M, Schmutzer T, Arend D, Thanki A, Ramirez‐Gonzalez R, Ayling M, Ayling S, Caccamo M, Mayer KF, Scholz U, Steinbach D, Quesneville H, Kersey PJ</ContributorList>
+		<Year>2016</Year>
+		<Month>3</Month>
+		<Day />
+		<OpenAccess>Gold Open Access</OpenAccess>
+	</publication>
+	<publication>
+		<id>10.1186/s40709-015-0032-5</id>
+		<Organisation>EI</Organisation>
+		<Category>Journal Article</Category>
+		<CategoryID>1</CategoryID>
+		<Title>Data integration in biological research: an overview</Title>
+		<DOI>10.1186/s40709-015-0032-5</DOI>
+		<JournalName>Journal of Biological Research-Thessaloniki</JournalName>
+		<JournalVolume>22</JournalVolume>
+		<JournalPages />
+		<ContributorIds>schneidv</ContributorIds>
+		<ContributorList>Lapatas V, Stefanidakis M, Jimenez RC, Via A, Schneider MV</ContributorList>
+		<Year>2015</Year>
+		<Month>9</Month>
+		<Day>2</Day>
+		<OpenAccess>Gold Open Access</OpenAccess>
 	</publication>
 	<publication>
 		<id>10.1016/j.clnu.2015.12.003</id>
